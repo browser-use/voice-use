@@ -1,0 +1,8 @@
+{
+ "model": "voxtral-mini-transcribe-3",
+ "clip": "d08",
+ "secs": 10.9,
+ "ms": 11281,
+ "usd": 0.000583333,
+ "text": "The Datadog monitor fired again because the Upstash Riddies instance hit its connection limit. Ping Radoslaw and open a ticket in Linear."
+}

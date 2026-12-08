@@ -1,0 +1,8 @@
+{
+ "model": "gpt-audio-mini",
+ "clip": "d45",
+ "secs": 9.844,
+ "ms": 6556,
+ "usd": 0.000546,
+ "text": "Pinged Oisin about the Hetzner outage in Helsinki. Replicate and Modal were fine, but the Turso edge replicas were down for ten minutes."
+}

@@ -1,0 +1,12 @@
+{
+  "name": "voice-use-name-bench",
+  "private": true,
+  "type": "module",
+  "description": "Which speech-to-text model spells the names you say?",
+  "scripts": {
+    "fetch": "uv run --no-project --with pyarrow python src/fetch-earnings.py",
+    "bench": "node --env-file=.env src/run.mjs dictation && node --env-file=.env src/run.mjs earnings && node --env-file=.env src/run.mjs latency",
+    "score": "node src/score.mjs"
+  },
+  "engines": { "node": ">=20.6" }
+}

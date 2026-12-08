@@ -1,0 +1,9 @@
+{
+ "model": "gemini-3.7-flash",
+ "clip": "d24",
+ "secs": 7.325,
+ "ms": null,
+ "usd": 0,
+ "text": "",
+ "error": "provider refused (SAFETY), scored as empty"
+}

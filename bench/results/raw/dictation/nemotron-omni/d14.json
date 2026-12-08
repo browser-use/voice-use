@@ -1,0 +1,8 @@
+{
+ "model": "nemotron-omni",
+ "clip": "d14",
+ "secs": 10.325,
+ "ms": 4654,
+ "usd": null,
+ "text": "We should move billing from Stripe Checkout to Ramp for vendors and ask Deel whether contractors in Guadalajara can be paid in pesos."
+}

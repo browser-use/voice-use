@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3-fal",
+ "clip": "d56",
+ "secs": 10.025,
+ "ms": 14201,
+ "usd": 0.015778895514332515,
+ "text": "Draft a reply to Hamish. Yes, Fenix can join the Datadog pilot, but only after Siddharth finishes the Grafana migration."
+}

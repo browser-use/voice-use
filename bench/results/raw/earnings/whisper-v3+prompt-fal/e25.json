@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3+prompt-fal",
+ "clip": "e25",
+ "secs": 15,
+ "ms": 10581,
+ "usd": null,
+ "text": "Good afternoon, this is the Chorus School Conference Operator. Welcome and thank you for joining the Generali Group 9 Months 2021 Results Conference Call. As a reminder, all participants are listen-only mode."
+}

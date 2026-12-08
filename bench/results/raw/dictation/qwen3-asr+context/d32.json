@@ -1,0 +1,8 @@
+{
+ "model": "qwen3-asr+context",
+ "clip": "d32",
+ "secs": 10.05,
+ "ms": 7651,
+ "usd": 0.00007614,
+ "text": "Let's name the new service Quilbyte Relay. Ashwin will own it. Bridget handles the Tailscale ACLs, and Oswaldo writes the runbook."
+}

@@ -1,0 +1,8 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "clip": "d33",
+ "secs": 9.194,
+ "ms": 1722,
+ "usd": 0.0003336,
+ "text": "Tell Femi the Xcode build fails on the M4 because of the Sparkle framework. Julanta fixed the same thing in the old Tori project."
+}

@@ -1,0 +1,8 @@
+{
+ "model": "scribe-v3",
+ "clip": "d52",
+ "secs": 10.225,
+ "ms": 6282,
+ "usd": 0.0005680555555555555,
+ "text": "The playwright tests pass locally, but fail on Blacksmith runners. Ask Joaquin if it's the Chromium version or the pnpm cache."
+}

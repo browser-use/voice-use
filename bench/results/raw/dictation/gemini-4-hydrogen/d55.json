@@ -1,0 +1,8 @@
+{
+ "model": "gemini-4-hydrogen",
+ "clip": "d55",
+ "secs": 10.2,
+ "ms": 1944,
+ "usd": 0.0025305,
+ "text": "Radoslaw says the Electron build is too big. Leocadia suggested Tauri, and Florentyna wants to try a native SwiftUI version instead."
+}

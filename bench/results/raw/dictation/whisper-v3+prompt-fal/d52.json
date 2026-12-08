@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3+prompt-fal",
+ "clip": "d52",
+ "secs": 10.225,
+ "ms": 7920,
+ "usd": null,
+ "text": "The playwright tests pass locally but fail on blacksmith runners. Ask Joaquin if it's the Chromium version or the PNPM cache."
+}

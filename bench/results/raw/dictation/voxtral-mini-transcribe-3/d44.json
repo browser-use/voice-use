@@ -1,0 +1,8 @@
+{
+ "model": "voxtral-mini-transcribe-3",
+ "clip": "d44",
+ "secs": 8.975,
+ "ms": 4487,
+ "usd": 0.0005249997,
+ "text": "Hey Benoit, the Cursor Rules file in the Mono repo is out of date. Copy the one Ingrid wrote for the Zed setup."
+}

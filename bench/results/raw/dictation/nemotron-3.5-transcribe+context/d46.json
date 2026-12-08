@@ -1,0 +1,8 @@
+{
+ "model": "nemotron-3.5-transcribe+context",
+ "clip": "d46",
+ "secs": 9.675,
+ "ms": 9934,
+ "usd": 0.0001631592,
+ "text": "Please thank Ade's for the Figma prototype. Mikkel will turn it into SwiftUI, and we'll put a test flight build out by Monday."
+}

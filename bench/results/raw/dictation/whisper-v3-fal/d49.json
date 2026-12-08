@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3-fal",
+ "clip": "d49",
+ "secs": 9.8,
+ "ms": 3711,
+ "usd": 0.004122856078825463,
+ "text": "Tell Bartholomew we'd love to test Vantablok with ClickHouse and Kafka, but the Debezium connector needs a license from Ignatius first."
+}

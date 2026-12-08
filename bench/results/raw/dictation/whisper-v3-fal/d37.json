@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3-fal",
+ "clip": "d37",
+ "secs": 8.75,
+ "ms": 4639,
+ "usd": 0.005154303903458442,
+ "text": "Ask Nkatchai to compare Whisper, Deepgram, and Assemblier on the Guadalajara recordings and put the results in Notion."
+}

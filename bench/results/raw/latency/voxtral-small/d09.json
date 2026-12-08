@@ -1,0 +1,8 @@
+{
+ "model": "voxtral-small",
+ "clip": "d09",
+ "secs": 8.683,
+ "ms": 791,
+ "usd": 0.0008789,
+ "text": "Ngozi wants to switch our docs from Docusaurus to Mintlify. I think that's fine, but let's keep the Algolia search working."
+}

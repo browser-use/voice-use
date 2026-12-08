@@ -1,0 +1,8 @@
+{
+ "model": "voxtral-small",
+ "clip": "d11",
+ "secs": 9.925,
+ "ms": 714,
+ "usd": 0.00102088,
+ "text": "Note to self: rewrite the onboarding in SwiftUI, test it on TestFlight, and ask Ilse to record a demo with Ghosty and Zed side by side."
+}

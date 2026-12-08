@@ -1,0 +1,8 @@
+{
+ "model": "gemini-3.6-flash",
+ "clip": "d11",
+ "secs": 9.925,
+ "ms": 2291,
+ "usd": 0.0007845,
+ "text": "Note to self: rewrite the onboarding in SwiftUI, test it on TestFlight, and ask Ilse to record a demo with Ghostty and Zed side by side."
+}

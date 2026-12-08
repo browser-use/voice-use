@@ -1,0 +1,8 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "clip": "d25",
+ "secs": 8.725,
+ "ms": 1898,
+ "usd": 0.00032,
+ "text": "Follow up with Chidinma about the irritable export, and ask Lars whether Retool can read directly from the ClickHouse cluster."
+}

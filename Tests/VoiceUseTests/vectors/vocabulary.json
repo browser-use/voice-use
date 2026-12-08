@@ -1,0 +1,310 @@
+{
+ "terms": [
+  [
+   "  Browser Use ",
+   "Browser Use"
+  ],
+  [
+   "bu-cloud.",
+   "bu-cloud"
+  ],
+  [
+   "alice@example.com",
+   null
+  ],
+  [
+   "https://x.dev",
+   null
+  ],
+  [
+   "~/Developer/hordr",
+   null
+  ],
+  [
+   "[WIP]",
+   null
+  ],
+  [
+   "one two three four five six",
+   null
+  ],
+  [
+   "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  ],
+  [
+   "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+   null
+  ],
+  [
+   "42",
+   null
+  ],
+  [
+   "Ünïcode Straße",
+   "Ünïcode Straße"
+  ],
+  [
+   "ﬁle ＡＢＣ",
+   "file ABC"
+  ],
+  [
+   "x",
+   null
+  ],
+  [
+   "--flag--",
+   "flag"
+  ],
+  [
+   "it's",
+   "it's"
+  ],
+  [
+   "C++",
+   null
+  ],
+  [
+   "R&D team",
+   "R&D team"
+  ],
+  [
+   "tab\there",
+   "tab here"
+  ],
+  [
+   "Wispr Flow!",
+   "Wispr Flow"
+  ]
+ ],
+ "picks": [
+  [
+   [
+    "Browser Use",
+    "hordr",
+    "Datadog",
+    "bu-cloud"
+   ],
+   [
+    "Tinybird",
+    "browser use",
+    "Mallory",
+    "[bad]",
+    "Alice",
+    "Oscar"
+   ],
+   6,
+   1,
+   [
+    "Tinybird",
+    "Browser Use",
+    "hordr",
+    "Datadog",
+    "Mallory",
+    "Alice"
+   ]
+  ],
+  [
+   [
+    "Browser Use",
+    "hordr",
+    "Datadog",
+    "bu-cloud"
+   ],
+   [
+    "Tinybird",
+    "browser use",
+    "Mallory",
+    "[bad]",
+    "Alice",
+    "Oscar"
+   ],
+   100,
+   0,
+   [
+    "Browser Use",
+    "hordr",
+    "Datadog",
+    "bu-cloud",
+    "Tinybird",
+    "Mallory",
+    "Alice",
+    "Oscar"
+   ]
+  ],
+  [
+   [],
+   [
+    "Tinybird",
+    "browser use"
+   ],
+   2,
+   0,
+   [
+    "Tinybird",
+    "browser use"
+   ]
+  ],
+  [
+   [
+    "Browser Use",
+    "hordr",
+    "Datadog"
+   ],
+   [],
+   3,
+   0,
+   [
+    "Browser Use",
+    "hordr",
+    "Datadog"
+   ]
+  ]
+ ],
+ "rank": {
+  "entries": [
+   {
+    "term": "bux",
+    "weight": 1.5,
+    "sources": [],
+    "lastSeen": null,
+    "pinned": false,
+    "mined": 0,
+    "boost": 0
+   },
+   {
+    "term": "bu_x",
+    "weight": 2,
+    "sources": [],
+    "lastSeen": null,
+    "pinned": false,
+    "mined": 0,
+    "boost": 0
+   },
+   {
+    "term": "bu-x",
+    "weight": 2,
+    "sources": [],
+    "lastSeen": null,
+    "pinned": false,
+    "mined": 0,
+    "boost": 0
+   },
+   {
+    "term": "bu x",
+    "weight": 1.5,
+    "sources": [],
+    "lastSeen": null,
+    "pinned": false,
+    "mined": 0,
+    "boost": 0
+   },
+   {
+    "term": "bü",
+    "weight": 2,
+    "sources": [],
+    "lastSeen": null,
+    "pinned": false,
+    "mined": 0,
+    "boost": 0
+   },
+   {
+    "term": "bu.x",
+    "weight": 2,
+    "sources": [],
+    "lastSeen": null,
+    "pinned": false,
+    "mined": 0,
+    "boost": 0
+   },
+   {
+    "term": "bu2",
+    "weight": 1.5,
+    "sources": [],
+    "lastSeen": null,
+    "pinned": false,
+    "mined": 0,
+    "boost": 0
+   },
+   {
+    "term": "Bu3",
+    "weight": 2,
+    "sources": [],
+    "lastSeen": null,
+    "pinned": false,
+    "mined": 0,
+    "boost": 0
+   },
+   {
+    "term": "zeta",
+    "weight": 2,
+    "sources": [],
+    "lastSeen": null,
+    "pinned": true,
+    "mined": 0,
+    "boost": 0
+   },
+   {
+    "term": "Alpha",
+    "weight": 1.5,
+    "sources": [],
+    "lastSeen": null,
+    "pinned": false,
+    "mined": 0,
+    "boost": 0
+   },
+   {
+    "term": "alpha2",
+    "weight": 2,
+    "sources": [],
+    "lastSeen": null,
+    "pinned": false,
+    "mined": 0,
+    "boost": 0
+   },
+   {
+    "term": "Ärger",
+    "weight": 2,
+    "sources": [],
+    "lastSeen": null,
+    "pinned": false,
+    "mined": 0,
+    "boost": 0
+   },
+   {
+    "term": "R&D",
+    "weight": 1.5,
+    "sources": [],
+    "lastSeen": null,
+    "pinned": false,
+    "mined": 0,
+    "boost": 0
+   },
+   {
+    "term": "C++",
+    "weight": 2,
+    "sources": [],
+    "lastSeen": null,
+    "pinned": false,
+    "mined": 0,
+    "boost": 0
+   }
+  ],
+  "ranked": [
+   "zeta",
+   "alpha2",
+   "bu-x",
+   "bu.x",
+   "Bu3",
+   "bu_x",
+   "bü",
+   "C++",
+   "Ärger",
+   "Alpha",
+   "bu x",
+   "bu2",
+   "bux",
+   "R&D"
+  ]
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3+prompt-fal",
+ "clip": "d04",
+ "secs": 10.4,
+ "ms": 1432,
+ "usd": null,
+ "text": "Draft an email to Sebastiaan at Phenix, saying we can do the pilot in Eindhoven next month if Lumora signs the data agreement."
+}

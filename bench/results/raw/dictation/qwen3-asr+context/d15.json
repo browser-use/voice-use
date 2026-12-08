@@ -1,0 +1,8 @@
+{
+ "model": "qwen3-asr+context",
+ "clip": "d15",
+ "secs": 8.729,
+ "ms": 12451,
+ "usd": 0.00006615,
+ "text": "Tell Aif the Clerk webhook is failing because Resend rejected the domain. She should add the DKIM record in Cloudflare."
+}

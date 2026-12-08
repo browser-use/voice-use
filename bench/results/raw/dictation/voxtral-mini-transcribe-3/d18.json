@@ -1,0 +1,8 @@
+{
+ "model": "voxtral-mini-transcribe-3",
+ "clip": "d18",
+ "secs": 10.483,
+ "ms": 11903,
+ "usd": 0.000583333,
+ "text": "The Pydantic validation error comes from FastAPI, not from LangChain. Yusuf already wrote a fix. It just needs a test in pytest."
+}

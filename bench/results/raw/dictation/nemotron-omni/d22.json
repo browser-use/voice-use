@@ -1,0 +1,8 @@
+{
+ "model": "nemotron-omni",
+ "clip": "d22",
+ "secs": 10.525,
+ "ms": 6186,
+ "usd": null,
+ "text": "Bun is about twice as fast as pnpm on our monorepo, but Deno still breaks the Vite plugin. Ask Kenji to write that up."
+}

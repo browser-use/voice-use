@@ -1,0 +1,8 @@
+{
+ "model": "gpt-audio-mini",
+ "clip": "d05",
+ "secs": 8.1,
+ "ms": 748,
+ "usd": 0.0005208,
+ "text": "Ask Xairoling whether Kaizenly still uses Turso or if they moved everything to Neon after the outage in March."
+}

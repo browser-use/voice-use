@@ -1,0 +1,8 @@
+{
+ "model": "scribe-v2",
+ "clip": "d42",
+ "secs": 8.044,
+ "ms": 6668,
+ "usd": 0.000446888888888889,
+ "text": "Can you ask Wiremu to check the Sentry alerts? Something in the Arno router is throwing since Rasmus upgraded Drizzle"
+}

@@ -1,0 +1,8 @@
+{
+ "model": "gemini-3.8-flash",
+ "clip": "d36",
+ "secs": 7.661,
+ "ms": 8830,
+ "usd": 0.00071925,
+ "text": "Mention in the changelog that Ghostty and Raycast are supported, and thank Eamon and Marisol for the Svelte rewrite."
+}

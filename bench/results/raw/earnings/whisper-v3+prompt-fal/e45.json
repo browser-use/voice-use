@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3+prompt-fal",
+ "clip": "e45",
+ "secs": 15,
+ "ms": 5061,
+ "usd": null,
+ "text": "will be in listen-only mode. Now I would like to turn the call over to Ms. Natalia Nuremberg, Investor Relations. Please go ahead. Good morning, everyone, and thanks for joining us today for the discussion of our third quarter 2021 with us."
+}

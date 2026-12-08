@@ -1,0 +1,8 @@
+{
+ "model": "mai-transcribe-2+keyterms",
+ "clip": "d56",
+ "secs": 10.025,
+ "ms": 5658,
+ "usd": 0.00030555555555555555,
+ "text": "Draft a reply to Hamish: \"Yes, Fennix can join the Datadog pilot, but only after Siddharth finishes the Grafana migration.\""
+}

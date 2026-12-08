@@ -1,0 +1,8 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "clip": "d40",
+ "secs": 11.225,
+ "ms": 2493,
+ "usd": 0.0003614,
+ "text": "Quick update. The Mintlify docs are live. The Algolia index is rebuilt. And Gwendolyn fixed the versal redirect for the old Docusaurus links."
+}

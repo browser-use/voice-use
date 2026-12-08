@@ -1,0 +1,8 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "clip": "d24",
+ "secs": 7.325,
+ "ms": 2692,
+ "usd": 0.0003145,
+ "text": "Tell Pieter-Jan that the Anthropic and Mistral keys are in the vault, and that Perplexity is only for the research agent."
+}

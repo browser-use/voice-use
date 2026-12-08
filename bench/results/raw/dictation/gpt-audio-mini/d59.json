@@ -1,0 +1,8 @@
+{
+ "model": "gpt-audio-mini",
+ "clip": "d59",
+ "secs": 9.425,
+ "ms": 3363,
+ "usd": 0.0005412,
+ "text": "Hi Solveig, Lumora’s Airtable base has the wrong Stripe IDs. Could you and Osvaldo fix them before Valentina runs the export?"
+}

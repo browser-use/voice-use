@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3-fal",
+ "clip": "e17",
+ "secs": 15,
+ "ms": 5760,
+ "usd": 0.006400112745544217,
+ "text": "hello and welcome to the Repsol's third quarter 2021 results conference call today's conference will be conducted by mr. Yosu Yoni mass CEO and a brief introduction will be given by"
+}

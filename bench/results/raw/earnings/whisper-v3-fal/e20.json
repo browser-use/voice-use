@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3-fal",
+ "clip": "e20",
+ "secs": 15,
+ "ms": 5788,
+ "usd": 0.00643118851576997,
+ "text": "I want to turn the presentation to José Humberto Acosta. José? Thank you, Juan Carlos. Now, turning to slide nine, I want to walk you through the evolution of the RURIMIS program."
+}

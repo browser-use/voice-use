@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3+prompt-fal",
+ "clip": "d58",
+ "secs": 10.3,
+ "ms": 3389,
+ "usd": null,
+ "text": "Ask Xiaoling and Yusuf to benchmark HONO vs. FastAPI on BUN and to post the numbers in the Slack channel by tonight."
+}

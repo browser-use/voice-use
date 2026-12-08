@@ -1,0 +1,8 @@
+{
+ "model": "scribe-v3+keyterms",
+ "clip": "d44",
+ "secs": 8.975,
+ "ms": 6346,
+ "usd": 0.0006232638888888889,
+ "text": "Hey, Benoit. The cursor rules file in the monorepo is out of date. Copy the one Ingrid wrote for the Zed setup."
+}

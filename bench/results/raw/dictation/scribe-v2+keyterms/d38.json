@@ -1,0 +1,8 @@
+{
+ "model": "scribe-v2+keyterms",
+ "clip": "d38",
+ "secs": 9.375,
+ "ms": 6406,
+ "usd": 0.0006510416666666666,
+ "text": "Hi, Tadhg. The LlamaIndex demo crashed because the Pinecone index was deleted. Can you rebuild it from the Weaviate backup?"
+}

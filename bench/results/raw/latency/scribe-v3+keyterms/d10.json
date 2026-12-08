@@ -1,0 +1,8 @@
+{
+ "model": "scribe-v3+keyterms",
+ "clip": "d10",
+ "secs": 10,
+ "ms": 359,
+ "usd": 0.0006944444444444445,
+ "text": "Can someone check why the Modal job keeps timing out? Replicate was faster last week, and Hugging Face inference is cheaper now."
+}

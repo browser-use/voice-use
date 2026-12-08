@@ -1,0 +1,8 @@
+{
+ "model": "qwen3-asr+context",
+ "clip": "e17",
+ "secs": 15,
+ "ms": 11397,
+ "usd": 0.0001134,
+ "text": "Hello and welcome to the Repsol third quarter 2021 results conference call. Today's conference will be conducted by Mr. Yosuoni Mas, CEO, and a brief introduction will be given by."
+}

@@ -1,0 +1,8 @@
+{
+ "model": "qwen3-asr+context",
+ "clip": "d10",
+ "secs": 10,
+ "ms": 497,
+ "usd": 0.0000756,
+ "text": "Can someone check why the modal job keeps timing out? Replicate was faster last week, and hugging face inference is cheaper now."
+}

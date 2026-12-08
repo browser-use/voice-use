@@ -1,0 +1,8 @@
+{
+ "model": "nemotron-omni",
+ "clip": "d26",
+ "secs": 10.2,
+ "ms": 3497,
+ "usd": null,
+ "text": "Can you ask Thiago to rerun the eval with Kafka turned off? Anika thinks the latency spike is coming from the Debezium connector."
+}

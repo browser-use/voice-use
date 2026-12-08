@@ -1,0 +1,8 @@
+{
+ "model": "qwen3-asr+context",
+ "clip": "e08",
+ "secs": 15,
+ "ms": 10444,
+ "usd": 0.0001134,
+ "text": "Core solution, allowing us to better serve the premium segment. Sazadapt was developed on top of Educo's LMS, a solution we acquired in July that will."
+}

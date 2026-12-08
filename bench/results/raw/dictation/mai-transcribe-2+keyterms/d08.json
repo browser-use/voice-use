@@ -1,0 +1,8 @@
+{
+ "model": "mai-transcribe-2+keyterms",
+ "clip": "d08",
+ "secs": 10.9,
+ "ms": 8828,
+ "usd": 0.00030555555555555555,
+ "text": "The Datadog monitor fired again because the Upstash Redis instance hit its connection limit. Ping Radoslaw and open a ticket in Linear."
+}

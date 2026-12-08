@@ -1,0 +1,8 @@
+{
+ "model": "qwen3-asr+context",
+ "clip": "d06",
+ "secs": 7.789,
+ "ms": 11686,
+ "usd": 0.00005913,
+ "text": "Tell Mateus the raycast extension is ready for review, and that Annalise wants a loom walkthrough before we ship it on Friday."
+}

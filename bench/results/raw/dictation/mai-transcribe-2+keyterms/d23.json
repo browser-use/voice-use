@@ -1,0 +1,8 @@
+{
+ "model": "mai-transcribe-2+keyterms",
+ "clip": "d23",
+ "secs": 9.325,
+ "ms": 11821,
+ "usd": 0.0002777777777777778,
+ "text": "Svetlana asked if we can ship the Tauri app before the Electron one. I said yes, as long as Gwendolyn signs off on the Sentry setup."
+}

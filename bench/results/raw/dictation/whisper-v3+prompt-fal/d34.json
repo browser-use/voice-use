@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3+prompt-fal",
+ "clip": "d34",
+ "secs": 10.425,
+ "ms": 3501,
+ "usd": null,
+ "text": "Reply to Dmitri. Thanks. We will evaluate Vantablok and Zentrix next quarter. For now, we're staying on Supabase and Upstash."
+}

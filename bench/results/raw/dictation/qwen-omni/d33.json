@@ -1,0 +1,8 @@
+{
+ "model": "qwen-omni",
+ "clip": "d33",
+ "secs": 9.194,
+ "ms": 9660,
+ "usd": 0.00020065,
+ "text": "Tell Femi the Xcode build fails on the M4 because of the Sparkle framework. Jolanta fixed the same thing in the old Tauri project."
+}

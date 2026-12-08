@@ -1,0 +1,8 @@
+{
+ "model": "qwen3-asr+context",
+ "clip": "d37",
+ "secs": 8.75,
+ "ms": 6651,
+ "usd": 0.00006642,
+ "text": "Ask Engkachi to compare Whisper, Deepgram, and Assemblie on the Guadalajara recordings, and put the results in Notion."
+}

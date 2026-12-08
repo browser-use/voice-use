@@ -1,0 +1,8 @@
+{
+ "model": "qwen-omni",
+ "clip": "d09",
+ "secs": 8.683,
+ "ms": 15267,
+ "usd": 0.00022498,
+ "text": "Ngozi wants to switch our docs from Docusaurus to Mintlify. I think that's fine, but let's keep the Algolia search working."
+}

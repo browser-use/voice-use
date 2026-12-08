@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3+prompt-fal",
+ "clip": "d22",
+ "secs": 10.525,
+ "ms": 4486,
+ "usd": null,
+ "text": "Bun is about twice as fast as PNPM on our Monorepo, but Deno still breaks the Vite plugin. Ask Kenji to write that up."
+}

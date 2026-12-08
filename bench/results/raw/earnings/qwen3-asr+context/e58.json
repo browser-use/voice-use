@@ -1,0 +1,8 @@
+{
+ "model": "qwen3-asr+context",
+ "clip": "e58",
+ "secs": 15,
+ "ms": 1480,
+ "usd": 0.0001134,
+ "text": "Refer to the beginning of the presentation for a full disclaimer. Now I will give the floor to our speaker, Deputy CEO Sergey Terebulin. Thank you. Thank you, everybody, for joining us at this call dedicated to Schneider Group."
+}

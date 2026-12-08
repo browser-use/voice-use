@@ -1,0 +1,8 @@
+{
+ "model": "gemini-3.8-flash",
+ "clip": "d14",
+ "secs": 10.325,
+ "ms": 15478,
+ "usd": 0.00076125,
+ "text": "We should move billing from Stripe checkout to Ramp for vendors and ask Deel whether contractors in Guadalajara can be paid in pesos."
+}

@@ -1,0 +1,909 @@
+[
+ {
+  "model": "gemini-4-neon",
+  "label": "Gemini 4 Neon + prompt (OpenRouter)",
+  "vocab": "prompt",
+  "complete": true,
+  "clips": 120,
+  "expected": 469,
+  "missed": 1,
+  "nameErr": 0.0021321961620469083,
+  "wer": 0.06691664263051629,
+  "dictation": {
+   "clips": 60,
+   "expected": 287,
+   "missed": 0,
+   "nameErr": 0,
+   "wer": 0.0061068702290076335
+  },
+  "earnings": {
+   "clips": 60,
+   "expected": 182,
+   "missed": 1,
+   "nameErr": 0.005494505494505495,
+   "wer": 0.10384793694946685
+  },
+  "p50": 3910.5,
+  "p95": 5499.75,
+  "latency": "sequential",
+  "usdPerHour": 2.093008781221171,
+  "worst": [
+   "Alexandar x1"
+  ]
+ },
+ {
+  "model": "gemini-4-carbon",
+  "label": "Gemini 4 Carbon + prompt (OpenRouter)",
+  "vocab": "prompt",
+  "complete": true,
+  "clips": 120,
+  "expected": 469,
+  "missed": 1,
+  "nameErr": 0.0021321961620469083,
+  "wer": 0.06807037784828382,
+  "dictation": {
+   "clips": 60,
+   "expected": 287,
+   "missed": 0,
+   "nameErr": 0,
+   "wer": 0.007633587786259542
+  },
+  "earnings": {
+   "clips": 60,
+   "expected": 182,
+   "missed": 1,
+   "nameErr": 0.005494505494505495,
+   "wer": 0.10477515067222995
+  },
+  "p50": 4671,
+  "p95": 7315.349999999999,
+  "latency": "sequential",
+  "usdPerHour": 1.1010363891071857,
+  "worst": [
+   "Alexandar x1"
+  ]
+ },
+ {
+  "model": "gemini-4-argon",
+  "label": "Gemini 4 Argon + prompt (OpenRouter)",
+  "vocab": "prompt",
+  "complete": true,
+  "clips": 120,
+  "expected": 469,
+  "missed": 2,
+  "nameErr": 0.0042643923240938165,
+  "wer": 0.06518603980386502,
+  "dictation": {
+   "clips": 60,
+   "expected": 287,
+   "missed": 0,
+   "nameErr": 0,
+   "wer": 0.0061068702290076335
+  },
+  "earnings": {
+   "clips": 60,
+   "expected": 182,
+   "missed": 2,
+   "nameErr": 0.01098901098901099,
+   "wer": 0.10106629578117757
+  },
+  "p50": 2987.5,
+  "p95": 4623.95,
+  "latency": "sequential",
+  "usdPerHour": 1.1030733590733597,
+  "worst": [
+   "Oseevskiy x1",
+   "Alexandar x1"
+  ]
+ },
+ {
+  "model": "gemini-4-hydrogen",
+  "label": "Gemini 4 Hydrogen + prompt (OpenRouter)",
+  "vocab": "prompt",
+  "complete": true,
+  "clips": 120,
+  "expected": 469,
+  "missed": 2,
+  "nameErr": 0.0042643923240938165,
+  "wer": 0.06691664263051629,
+  "dictation": {
+   "clips": 60,
+   "expected": 287,
+   "missed": 0,
+   "nameErr": 0,
+   "wer": 0.0030534351145038168
+  },
+  "earnings": {
+   "clips": 60,
+   "expected": 182,
+   "missed": 2,
+   "nameErr": 0.01098901098901099,
+   "wer": 0.10570236439499305
+  },
+  "p50": 1997,
+  "p95": 3453.799999999999,
+  "latency": "sequential",
+  "usdPerHour": 0.9249282809990779,
+  "worst": [
+   "Regu x1",
+   "Alexandar x1"
+  ]
+ },
+ {
+  "model": "qwen-omni",
+  "label": "Qwen3.8 Omni Flash + prompt (OpenRouter)",
+  "vocab": "prompt",
+  "complete": true,
+  "clips": 120,
+  "expected": 469,
+  "missed": 6,
+  "nameErr": 0.01279317697228145,
+  "wer": 0.0744159215460052,
+  "dictation": {
+   "clips": 60,
+   "expected": 287,
+   "missed": 1,
+   "nameErr": 0.003484320557491289,
+   "wer": 0.0053435114503816794
+  },
+  "earnings": {
+   "clips": 60,
+   "expected": 182,
+   "missed": 5,
+   "nameErr": 0.027472527472527472,
+   "wer": 0.11636532220676866
+  },
+  "p50": 4063.5,
+  "p95": 8480.499999999996,
+  "latency": "sequential",
+  "usdPerHour": 0.06888552704411113,
+  "worst": [
+   "Hamish x1",
+   "Ju x1",
+   "Hwan x1",
+   "Marco x1",
+   "Geraldo x1",
+   "Alexandar x1"
+  ]
+ },
+ {
+  "model": "scribe-v2+keyterms",
+  "label": "ElevenLabs Scribe v2 + keyterms",
+  "vocab": "keyterms",
+  "complete": true,
+  "clips": 120,
+  "expected": 469,
+  "missed": 8,
+  "nameErr": 0.017057569296375266,
+  "wer": 0.07643495817709836,
+  "dictation": {
+   "clips": 60,
+   "expected": 287,
+   "missed": 3,
+   "nameErr": 0.010452961672473868,
+   "wer": 0.00916030534351145
+  },
+  "earnings": {
+   "clips": 60,
+   "expected": 182,
+   "missed": 5,
+   "nameErr": 0.027472527472527472,
+   "wer": 0.11729253592953176
+  },
+  "p50": 589,
+  "p95": 784.2499999999999,
+  "latency": "sequential",
+  "usdPerHour": 0.25,
+  "worst": [
+   "Postgres x1",
+   "Nimbleport x1",
+   "Hono x1",
+   "Setiawan x1",
+   "de Sa Cavalcante Neto x1",
+   "Chorus x1"
+  ]
+ },
+ {
+  "model": "gemini-3.6-flash",
+  "label": "Gemini 3.6 Flash + prompt (OpenRouter)",
+  "vocab": "prompt",
+  "complete": true,
+  "clips": 120,
+  "expected": 469,
+  "missed": 15,
+  "nameErr": 0.031982942430703626,
+  "wer": 0.06633977502163253,
+  "dictation": {
+   "clips": 60,
+   "expected": 287,
+   "missed": 5,
+   "nameErr": 0.017421602787456445,
+   "wer": 0.009923664122137405
+  },
+  "earnings": {
+   "clips": 60,
+   "expected": 182,
+   "missed": 10,
+   "nameErr": 0.054945054945054944,
+   "wer": 0.10060268891979601
+  },
+  "p50": 1147.5,
+  "p95": 1278.95,
+  "latency": "sequential",
+  "usdPerHour": 0.19208958895684555,
+  "worst": [
+   "Xiaoling x1",
+   "Wiremu x1",
+   "Hono x1",
+   "Adaeze x1",
+   "Achterberg x1",
+   "Ju x1"
+  ]
+ },
+ {
+  "model": "voxtral-mini-transcribe-3",
+  "label": "Mistral Voxtral Mini Transcribe 3 (OpenRouter STT)",
+  "vocab": "keyterms",
+  "complete": true,
+  "clips": 120,
+  "expected": 469,
+  "missed": 19,
+  "nameErr": 0.04051172707889126,
+  "wer": 0.07989616383040092,
+  "dictation": {
+   "clips": 60,
+   "expected": 287,
+   "missed": 6,
+   "nameErr": 0.020905923344947737,
+   "wer": 0.016793893129770993
+  },
+  "earnings": {
+   "clips": 60,
+   "expected": 182,
+   "missed": 13,
+   "nameErr": 0.07142857142857142,
+   "wer": 0.11821974965229486
+  },
+  "p50": 663.5,
+  "p95": 811.9999999999999,
+  "latency": "sequential",
+  "usdPerHour": 0.20636199640550804,
+  "worst": [
+   "Pieter-Jan x2",
+   "Ju x2",
+   "Ninety One x2",
+   "Steel x1",
+   "Fly.io x1",
+   "Render x1"
+  ]
+ },
+ {
+  "model": "scribe-v3+keyterms",
+  "label": "ElevenLabs Scribe v3 + keyterms",
+  "vocab": "keyterms",
+  "complete": true,
+  "clips": 120,
+  "expected": 469,
+  "missed": 28,
+  "nameErr": 0.05970149253731343,
+  "wer": 0.12344966830112489,
+  "dictation": {
+   "clips": 60,
+   "expected": 287,
+   "missed": 2,
+   "nameErr": 0.006968641114982578,
+   "wer": 0.009923664122137405
+  },
+  "earnings": {
+   "clips": 60,
+   "expected": 182,
+   "missed": 26,
+   "nameErr": 0.14285714285714285,
+   "wer": 0.1923968474733426
+  },
+  "p50": 416,
+  "p95": 528.3999999999999,
+  "latency": "sequential",
+  "usdPerHour": 0.25,
+  "worst": [
+   "Ghostty x2",
+   "Jose x2",
+   "Setiawan x1",
+   "Andy x1",
+   "Humberto x1",
+   "Acosta x1"
+  ]
+ },
+ {
+  "model": "mai-transcribe-2+keyterms",
+  "label": "Microsoft MAI-Transcribe-2 + keyterms (OpenRouter STT)",
+  "vocab": "keyterms",
+  "complete": true,
+  "clips": 120,
+  "expected": 469,
+  "missed": 29,
+  "nameErr": 0.06183368869936034,
+  "wer": 0.06518603980386502,
+  "dictation": {
+   "clips": 60,
+   "expected": 287,
+   "missed": 9,
+   "nameErr": 0.0313588850174216,
+   "wer": 0.01603053435114504
+  },
+  "earnings": {
+   "clips": 60,
+   "expected": 182,
+   "missed": 20,
+   "nameErr": 0.10989010989010989,
+   "wer": 0.09503940658321743
+  },
+  "p50": 405.5,
+  "p95": 538.1999999999999,
+  "latency": "sequential",
+  "usdPerHour": 0.10646803567157538,
+  "worst": [
+   "Ghostty x2",
+   "Ninety One x2",
+   "Xiaoling x1",
+   "Anneliese x1",
+   "Ines x1",
+   "Steel x1"
+  ]
+ },
+ {
+  "model": "gpt-audio-mini",
+  "label": "OpenAI gpt-audio-mini + prompt (OpenRouter)",
+  "vocab": "prompt",
+  "complete": true,
+  "clips": 120,
+  "expected": 469,
+  "missed": 29,
+  "nameErr": 0.06183368869936034,
+  "wer": 0.10527833862128641,
+  "dictation": {
+   "clips": 60,
+   "expected": 287,
+   "missed": 11,
+   "nameErr": 0.03832752613240418,
+   "wer": 0.017557251908396947
+  },
+  "earnings": {
+   "clips": 60,
+   "expected": 182,
+   "missed": 18,
+   "nameErr": 0.0989010989010989,
+   "wer": 0.15855354659248957
+  },
+  "p50": 721,
+  "p95": 1003.25,
+  "latency": "sequential",
+  "usdPerHour": 0.11890885980797489,
+  "worst": [
+   "Xiaoling x1",
+   "Ilse x1",
+   "Airtable x1",
+   "Dmitri x1",
+   "Deel x1",
+   "Nkechi x1"
+  ]
+ },
+ {
+  "model": "gemini-3.7-flash",
+  "label": "Gemini 3.7 Flash + prompt (OpenRouter)",
+  "vocab": "prompt",
+  "complete": true,
+  "clips": 120,
+  "expected": 469,
+  "missed": 29,
+  "nameErr": 0.06183368869936034,
+  "wer": 0.1173925584078454,
+  "dictation": {
+   "clips": 60,
+   "expected": 287,
+   "missed": 12,
+   "nameErr": 0.041811846689895474,
+   "wer": 0.05725190839694656
+  },
+  "earnings": {
+   "clips": 60,
+   "expected": 182,
+   "missed": 17,
+   "nameErr": 0.09340659340659341,
+   "wer": 0.15391747797867408
+  },
+  "p50": 2000.5,
+  "p95": 3489.45,
+  "latency": "sequential",
+  "usdPerHour": 0.19377109212321394,
+  "worst": [
+   "Pieter-Jan x1",
+   "Perplexity x1",
+   "Anthropic x1",
+   "Mistral x1",
+   "LlamaIndex x1",
+   "Pinecone x1"
+  ]
+ },
+ {
+  "model": "voxtral-small",
+  "label": "Mistral Voxtral Small 24B + prompt (OpenRouter)",
+  "vocab": "prompt",
+  "complete": true,
+  "clips": 120,
+  "expected": 469,
+  "missed": 29,
+  "nameErr": 0.06183368869936034,
+  "wer": 0.13844822613210267,
+  "dictation": {
+   "clips": 60,
+   "expected": 287,
+   "missed": 14,
+   "nameErr": 0.04878048780487805,
+   "wer": 0.11221374045801527
+  },
+  "earnings": {
+   "clips": 60,
+   "expected": 182,
+   "missed": 15,
+   "nameErr": 0.08241758241758242,
+   "wer": 0.15438108484005564
+  },
+  "p50": 704.5,
+  "p95": 2411.0499999999975,
+  "latency": "sequential",
+  "usdPerHour": 0.3666973505996515,
+  "worst": [
+   "Ghostty x1",
+   "Nimbleport x1",
+   "Ines x1",
+   "Pieter-Jan x1",
+   "Tauri x1",
+   "Deel x1"
+  ]
+ },
+ {
+  "model": "gemini-3.8-flash",
+  "label": "Gemini 3.8 Flash + prompt (OpenRouter)",
+  "vocab": "prompt",
+  "complete": true,
+  "clips": 120,
+  "expected": 469,
+  "missed": 37,
+  "nameErr": 0.07889125799573561,
+  "wer": 0.1289299105855206,
+  "dictation": {
+   "clips": 60,
+   "expected": 287,
+   "missed": 13,
+   "nameErr": 0.04529616724738676,
+   "wer": 0.05801526717557252
+  },
+  "earnings": {
+   "clips": 60,
+   "expected": 182,
+   "missed": 24,
+   "nameErr": 0.13186813186813187,
+   "wer": 0.17199814557255447
+  },
+  "p50": 1853.5,
+  "p95": 4389.049999999999,
+  "latency": "sequential",
+  "usdPerHour": 0.19304500254046605,
+  "worst": [
+   "Pieter-Jan x1",
+   "Perplexity x1",
+   "Anthropic x1",
+   "Mistral x1",
+   "LlamaIndex x1",
+   "Pinecone x1"
+  ]
+ },
+ {
+  "model": "nemotron-omni",
+  "label": "NVIDIA Nemotron 3 Nano Omni + prompt (fal)",
+  "vocab": "prompt",
+  "complete": true,
+  "clips": 120,
+  "expected": 469,
+  "missed": 56,
+  "nameErr": 0.11940298507462686,
+  "wer": 0.10181713296798385,
+  "dictation": {
+   "clips": 60,
+   "expected": 287,
+   "missed": 22,
+   "nameErr": 0.07665505226480836,
+   "wer": 0.022137404580152672
+  },
+  "earnings": {
+   "clips": 60,
+   "expected": 182,
+   "missed": 34,
+   "nameErr": 0.18681318681318682,
+   "wer": 0.1502086230876217
+  },
+  "p50": 896,
+  "p95": 1284.5,
+  "latency": "sequential",
+  "usdPerHour": null,
+  "worst": [
+   "Fennix x2",
+   "Saoirse x2",
+   "Tauri x2",
+   "Ju x2",
+   "Celikbilek x2",
+   "Pydantic x1"
+  ]
+ },
+ {
+  "model": "gemini-3.5-flash-lite",
+  "label": "Gemini 3.5 Flash-Lite + prompt (OpenRouter)",
+  "vocab": "prompt",
+  "complete": true,
+  "clips": 120,
+  "expected": 469,
+  "missed": 67,
+  "nameErr": 0.14285714285714285,
+  "wer": 0.09576002307470435,
+  "dictation": {
+   "clips": 60,
+   "expected": 287,
+   "missed": 36,
+   "nameErr": 0.1254355400696864,
+   "wer": 0.046564885496183206
+  },
+  "earnings": {
+   "clips": 60,
+   "expected": 182,
+   "missed": 31,
+   "nameErr": 0.17032967032967034,
+   "wer": 0.12563745943439963
+  },
+  "p50": 1022,
+  "p95": 1518.9499999999998,
+  "latency": "sequential",
+  "usdPerHour": 0.08801825947312673,
+  "worst": [
+   "Saoirse x2",
+   "Radoslaw x2",
+   "Deel x2",
+   "Tauri x2",
+   "Ninety One x2",
+   "Hetzner x1"
+  ]
+ },
+ {
+  "model": "nemotron-3.5-transcribe+context",
+  "label": "NVIDIA Nemotron 3.5 Transcribe + context terms (OpenRouter STT)",
+  "vocab": "prompt",
+  "complete": true,
+  "clips": 120,
+  "expected": 469,
+  "missed": 72,
+  "nameErr": 0.1535181236673774,
+  "wer": 0.11191231612344966,
+  "dictation": {
+   "clips": 60,
+   "expected": 287,
+   "missed": 38,
+   "nameErr": 0.13240418118466898,
+   "wer": 0.03969465648854962
+  },
+  "earnings": {
+   "clips": 60,
+   "expected": 182,
+   "missed": 34,
+   "nameErr": 0.18681318681318682,
+   "wer": 0.15577190542420027
+  },
+  "p50": 442,
+  "p95": 686.4499999999999,
+  "latency": "sequential",
+  "usdPerHour": 0.0717476273634059,
+  "worst": [
+   "Tauri x3",
+   "TestFlight x2",
+   "Ghostty x2",
+   "Deel x2",
+   "Pieter-Jan x2",
+   "Wroclaw x2"
+  ]
+ },
+ {
+  "model": "whisper-v3+prompt-fal",
+  "label": "Whisper large-v3 + prompt (fal whisper)",
+  "vocab": "prompt",
+  "complete": true,
+  "clips": 120,
+  "expected": 469,
+  "missed": 84,
+  "nameErr": 0.1791044776119403,
+  "wer": 0.14162099798096336,
+  "dictation": {
+   "clips": 60,
+   "expected": 287,
+   "missed": 56,
+   "nameErr": 0.1951219512195122,
+   "wer": 0.06946564885496183
+  },
+  "earnings": {
+   "clips": 60,
+   "expected": 182,
+   "missed": 28,
+   "nameErr": 0.15384615384615385,
+   "wer": 0.1854427445526194
+  },
+  "p50": 1007.5,
+  "p95": 1653.4499999999998,
+  "latency": "sequential",
+  "usdPerHour": 0.36,
+  "worst": [
+   "Fennix x4",
+   "Kaizenly x3",
+   "Vantablock x3",
+   "Tauri x3",
+   "PostHog x2",
+   "Turso x2"
+  ]
+ },
+ {
+  "model": "scribe-v2",
+  "label": "ElevenLabs Scribe v2, no keyterms",
+  "vocab": "none",
+  "complete": true,
+  "clips": 120,
+  "expected": 469,
+  "missed": 112,
+  "nameErr": 0.23880597014925373,
+  "wer": 0.10787424286126333,
+  "dictation": {
+   "clips": 60,
+   "expected": 287,
+   "missed": 67,
+   "nameErr": 0.23344947735191637,
+   "wer": 0.06183206106870229
+  },
+  "earnings": {
+   "clips": 60,
+   "expected": 182,
+   "missed": 45,
+   "nameErr": 0.24725274725274726,
+   "wer": 0.1358368103847937
+  },
+  "p50": 446.5,
+  "p95": 911.0499999999996,
+  "latency": "sequential",
+  "usdPerHour": 0.2,
+  "worst": [
+   "Fennix x4",
+   "Lumora x3",
+   "Kaizenly x3",
+   "Nimbleport x3",
+   "Tauri x3",
+   "Ghostty x2"
+  ]
+ },
+ {
+  "model": "scribe-v3",
+  "label": "ElevenLabs Scribe v3, no keyterms",
+  "vocab": "none",
+  "complete": true,
+  "clips": 120,
+  "expected": 469,
+  "missed": 149,
+  "nameErr": 0.31769722814498935,
+  "wer": 0.1724834150562446,
+  "dictation": {
+   "clips": 60,
+   "expected": 287,
+   "missed": 63,
+   "nameErr": 0.21951219512195122,
+   "wer": 0.06259541984732825
+  },
+  "earnings": {
+   "clips": 60,
+   "expected": 182,
+   "missed": 86,
+   "nameErr": 0.4725274725274725,
+   "wer": 0.23922114047287898
+  },
+  "p50": 410,
+  "p95": 541.9499999999999,
+  "latency": "sequential",
+  "usdPerHour": 0.2,
+  "worst": [
+   "Fennix x4",
+   "Orbitalis x3",
+   "SONAE x3",
+   "Radoslaw x2",
+   "Ghostty x2",
+   "Leocadia x2"
+  ]
+ },
+ {
+  "model": "apple-speech+vocab",
+  "label": "Apple Speech (on-device, SpeechAnalyzer DictationTranscriber) + contextual strings",
+  "vocab": "contextual strings",
+  "complete": true,
+  "clips": 120,
+  "expected": 469,
+  "missed": 159,
+  "nameErr": 0.3390191897654584,
+  "wer": 0.21372944909143352,
+  "dictation": {
+   "clips": 60,
+   "expected": 287,
+   "missed": 62,
+   "nameErr": 0.21602787456445993,
+   "wer": 0.1099236641221374
+  },
+  "earnings": {
+   "clips": 60,
+   "expected": 182,
+   "missed": 97,
+   "nameErr": 0.532967032967033,
+   "wer": 0.2767732962447844
+  },
+  "p50": 560,
+  "p95": 738.5,
+  "latency": "own",
+  "usdPerHour": 0,
+  "worst": [
+   "Niamh x2",
+   "Supabase x2",
+   "Fennix x2",
+   "Xiaoling x2",
+   "Reykjavik x2",
+   "Saoirse x2"
+  ]
+ },
+ {
+  "model": "whisper-v3-fal",
+  "label": "Whisper large-v3 (fal wizper)",
+  "vocab": "none",
+  "complete": true,
+  "clips": 120,
+  "expected": 469,
+  "missed": 175,
+  "nameErr": 0.373134328358209,
+  "wer": 0.15863859244303433,
+  "dictation": {
+   "clips": 60,
+   "expected": 287,
+   "missed": 88,
+   "nameErr": 0.30662020905923343,
+   "wer": 0.09389312977099237
+  },
+  "earnings": {
+   "clips": 60,
+   "expected": 182,
+   "missed": 87,
+   "nameErr": 0.47802197802197804,
+   "wer": 0.1979601298099212
+  },
+  "p50": 707,
+  "p95": 888.05,
+  "latency": "sequential",
+  "usdPerHour": 0.36,
+  "worst": [
+   "Fennix x4",
+   "Kaizenly x3",
+   "Vantablock x3",
+   "Tauri x3",
+   "SONAE x3",
+   "PostHog x2"
+  ]
+ },
+ {
+  "model": "qwen3-asr+context",
+  "label": "Qwen3-ASR-1.7B + context (OpenRouter STT)",
+  "vocab": "prompt",
+  "complete": true,
+  "clips": 120,
+  "expected": 469,
+  "missed": 204,
+  "nameErr": 0.4349680170575693,
+  "wer": 0.1323911162388232,
+  "dictation": {
+   "clips": 60,
+   "expected": 287,
+   "missed": 110,
+   "nameErr": 0.3832752613240418,
+   "wer": 0.10152671755725191
+  },
+  "earnings": {
+   "clips": 60,
+   "expected": 182,
+   "missed": 94,
+   "nameErr": 0.5164835164835165,
+   "wer": 0.15113583681038478
+  },
+  "p50": 463,
+  "p95": 874.1999999999998,
+  "latency": "sequential",
+  "usdPerHour": 0.02724268356852422,
+  "worst": [
+   "Fennix x4",
+   "Lumora x3",
+   "Kaizenly x3",
+   "Quillbyte x3",
+   "Zentrix x3",
+   "Tauri x3"
+  ]
+ },
+ {
+  "model": "apple-speechtranscriber",
+  "label": "Apple SpeechTranscriber (on-device, SpeechAnalyzer; ignores contextual strings)",
+  "vocab": "none",
+  "complete": true,
+  "clips": 120,
+  "expected": 469,
+  "missed": 274,
+  "nameErr": 0.5842217484008528,
+  "wer": 0.19267378136717622,
+  "dictation": {
+   "clips": 60,
+   "expected": 287,
+   "missed": 146,
+   "nameErr": 0.5087108013937283,
+   "wer": 0.1633587786259542
+  },
+  "earnings": {
+   "clips": 60,
+   "expected": 182,
+   "missed": 128,
+   "nameErr": 0.7032967032967034,
+   "wer": 0.21047751506722298
+  },
+  "p50": 148,
+  "p95": 182.05,
+  "latency": "own",
+  "usdPerHour": 0,
+  "worst": [
+   "Fennix x4",
+   "Lumora x4",
+   "Kaizenly x3",
+   "Quillbyte x3",
+   "Tauri x3",
+   "SONAE x3"
+  ]
+ },
+ {
+  "model": "apple-speech",
+  "label": "Apple Speech (on-device, SpeechAnalyzer DictationTranscriber)",
+  "vocab": "none",
+  "complete": true,
+  "clips": 120,
+  "expected": 469,
+  "missed": 307,
+  "nameErr": 0.6545842217484008,
+  "wer": 0.26997404095760025,
+  "dictation": {
+   "clips": 60,
+   "expected": 287,
+   "missed": 170,
+   "nameErr": 0.5923344947735192,
+   "wer": 0.22137404580152673
+  },
+  "earnings": {
+   "clips": 60,
+   "expected": 182,
+   "missed": 137,
+   "nameErr": 0.7527472527472527,
+   "wer": 0.2994900324524803
+  },
+  "p50": 336,
+  "p95": 466.74999999999994,
+  "latency": "own",
+  "usdPerHour": 0,
+  "worst": [
+   "Fennix x4",
+   "Lumora x4",
+   "Orbitalis x4",
+   "Zentrix x4",
+   "ClickHouse x3",
+   "Grafana x3"
+  ]
+ }
+]

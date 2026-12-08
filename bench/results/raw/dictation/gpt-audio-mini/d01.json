@@ -1,0 +1,8 @@
+{
+ "model": "gpt-audio-mini",
+ "clip": "d01",
+ "secs": 10.35,
+ "ms": 9014,
+ "usd": 0.0005586,
+ "text": "Hey Niamh, can you move the Tinybird pipe to ClickHouse Cloud before Thursday? Oluwaseun said the PostHog export is double counting signups again."
+}

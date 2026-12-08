@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3+prompt-fal",
+ "clip": "d03",
+ "secs": 9.844,
+ "ms": 1581,
+ "usd": null,
+ "text": "Quick note for the stand-up. Kateryna fixed the playwright flake, Joaquin is still blocked on the Vercel preview, and Thandiwe needs access to Grafana."
+}

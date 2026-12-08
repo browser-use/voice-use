@@ -1,0 +1,8 @@
+{
+ "model": "qwen-omni",
+ "clip": "d16",
+ "secs": 10.375,
+ "ms": 20556,
+ "usd": 0.00043529,
+ "text": "Message for Benedikt. Nimbleport wants the Terraform module open sourced, but Kwabena thinks we should wait until the Pulumi port is done."
+}

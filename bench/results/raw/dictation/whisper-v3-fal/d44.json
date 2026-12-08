@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3-fal",
+ "clip": "d44",
+ "secs": 8.975,
+ "ms": 3183,
+ "usd": 0.003536490187462062,
+ "text": "Hey Benoit, the cursor rules file in the mono repo is out of date. Copy the one Ingrid wrote for the Z setup."
+}

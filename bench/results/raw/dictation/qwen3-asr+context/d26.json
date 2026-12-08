@@ -1,0 +1,8 @@
+{
+ "model": "qwen3-asr+context",
+ "clip": "d26",
+ "secs": 10.2,
+ "ms": 7744,
+ "usd": 0.00007722,
+ "text": "Can you ask Thaygo to rerun the eval with Kafka turned off? Annika thinks the latency spike is coming from the Dibesium connector."
+}

@@ -1,0 +1,8 @@
+{
+ "model": "nemotron-3.5-transcribe+context",
+ "clip": "d44",
+ "secs": 8.975,
+ "ms": 7697,
+ "usd": 0.0001511622,
+ "text": "Hey Benoit, the cursor rules file in the mono repo is out of date. Copy the one Ingrid wrote for the Zed setup."
+}

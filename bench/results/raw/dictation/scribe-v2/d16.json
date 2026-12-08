@@ -1,0 +1,8 @@
+{
+ "model": "scribe-v2",
+ "clip": "d16",
+ "secs": 10.375,
+ "ms": 7787,
+ "usd": 0.0005763888888888889,
+ "text": "Message for Benedict. Nimble Port wants the Terraform module open sourced, but Kwabena thinks we should wait until the Pulumi port is done."
+}

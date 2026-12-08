@@ -1,0 +1,8 @@
+{
+ "model": "voxtral-mini-transcribe-3",
+ "clip": "d20",
+ "secs": 11.05,
+ "ms": 11059,
+ "usd": 0.0006416663,
+ "text": "Ask Lorcan if the Postgres replica in Frankfurt is still lagging. If it is, Siobhan wants to fail over to the Hetzner box in Helsinki."
+}

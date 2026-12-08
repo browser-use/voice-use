@@ -1,0 +1,8 @@
+{
+ "model": "mai-transcribe-2+keyterms",
+ "clip": "d42",
+ "secs": 8.044,
+ "ms": 7713,
+ "usd": 0.00025,
+ "text": "Can you ask Wiremu to check the Sentry alerts? Something in the Hono router is throwing since Rasmus upgraded Drizzle."
+}

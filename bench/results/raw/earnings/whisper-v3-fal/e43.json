@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3-fal",
+ "clip": "e43",
+ "secs": 15,
+ "ms": 3821,
+ "usd": 0.004245241623253571,
+ "text": "Mr. Pavel Gruza, Vice President for Foreign Assets, and Mr. Andrzej Kainzbog, Vice President for Finance."
+}

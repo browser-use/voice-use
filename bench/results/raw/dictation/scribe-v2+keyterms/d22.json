@@ -1,0 +1,8 @@
+{
+ "model": "scribe-v2+keyterms",
+ "clip": "d22",
+ "secs": 10.525,
+ "ms": 15857,
+ "usd": 0.0007309027777777778,
+ "text": "Bun is about twice as fast as pnpm on our monorepo, but Deno still breaks the Vite plugin. Ask Kenji to write that up"
+}

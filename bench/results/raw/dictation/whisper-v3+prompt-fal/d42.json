@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3+prompt-fal",
+ "clip": "d42",
+ "secs": 8.044,
+ "ms": 4833,
+ "usd": null,
+ "text": "Can you ask Wiremoo to check the sentry alerts? Something in the Anno router is throwing since Rasma's upgraded Drizzle."
+}

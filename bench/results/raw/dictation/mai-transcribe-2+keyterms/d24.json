@@ -1,0 +1,8 @@
+{
+ "model": "mai-transcribe-2+keyterms",
+ "clip": "d24",
+ "secs": 7.325,
+ "ms": 10444,
+ "usd": 0.00022222222222222223,
+ "text": "Tell Pieter-Jan that the Anthropic and Mistral keys are in the vault, and that Perplexity is only for the research agent."
+}

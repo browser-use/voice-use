@@ -1,0 +1,8 @@
+{
+ "model": "gemini-3.6-flash",
+ "clip": "d42",
+ "secs": 8.044,
+ "ms": 2586,
+ "usd": 0.000726,
+ "text": "Can you ask Weiremu to check the Sentry alerts? Something in the anno router is throwing since Rasmus upgraded Drizzle."
+}

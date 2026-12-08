@@ -1,0 +1,8 @@
+{
+ "model": "voxtral-small",
+ "clip": "d40",
+ "secs": 11.225,
+ "ms": 7502,
+ "usd": 0.0011799,
+ "text": "Quick update, the Mintlify docs are live, the Algolia index is rebuilt, and Gwendolyn fixed the Vercel redirect for the old Docusaurus links."
+}

@@ -1,0 +1,8 @@
+{
+ "model": "scribe-v3+keyterms",
+ "clip": "d33",
+ "secs": 9.194,
+ "ms": 14682,
+ "usd": 0.0006384722222222222,
+ "text": "Tell Femi the Xcode build fails on the M4 because of the Sparkle framework. Jolanta fixed the same thing in the old Tauri project."
+}

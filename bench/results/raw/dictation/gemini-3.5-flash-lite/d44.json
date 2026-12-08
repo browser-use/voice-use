@@ -1,0 +1,8 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "clip": "d44",
+ "secs": 8.975,
+ "ms": 2918,
+ "usd": 0.0003243,
+ "text": "Hey Benoit, the cursor rules file in the monorepo is out of date. Copy the one Ingrid wrote for the Zed setup."
+}

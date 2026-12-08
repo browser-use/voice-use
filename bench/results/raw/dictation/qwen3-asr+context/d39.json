@@ -1,0 +1,8 @@
+{
+ "model": "qwen3-asr+context",
+ "clip": "d39",
+ "secs": 9.925,
+ "ms": 7134,
+ "usd": 0.00007533,
+ "text": "Schedule a review with Maximilian Iodelli and Solveg on Wednesday to decide between Render and Fly.io for the Nimbleport API."
+}

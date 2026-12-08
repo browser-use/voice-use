@@ -1,0 +1,8 @@
+{
+ "model": "gemini-3.7-flash",
+ "clip": "d52",
+ "secs": 10.225,
+ "ms": 1729,
+ "usd": 0.00077475,
+ "text": "The Playwright tests pass locally, but fail on Blacksmith runners. Ask Joaquin if it's the Chromium version or the pnpm cache."
+}

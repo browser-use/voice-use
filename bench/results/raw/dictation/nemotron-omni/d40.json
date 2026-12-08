@@ -1,0 +1,8 @@
+{
+ "model": "nemotron-omni",
+ "clip": "d40",
+ "secs": 11.225,
+ "ms": 4738,
+ "usd": null,
+ "text": "Quick update: the Mintlify docs are live, the Algolia index is rebuilt, and Gwendolyn fixed the versal redirect for the old Docusaurus links."
+}

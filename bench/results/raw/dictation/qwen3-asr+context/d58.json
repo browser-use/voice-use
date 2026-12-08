@@ -1,0 +1,8 @@
+{
+ "model": "qwen3-asr+context",
+ "clip": "d58",
+ "secs": 10.3,
+ "ms": 4586,
+ "usd": 0.00007803,
+ "text": "Ask Zioling and Yusuf to benchmark Hono versus FastAPI on Bun, and to post the numbers in the Slack channel by tonight."
+}

@@ -1,0 +1,8 @@
+{
+ "model": "mai-transcribe-2+keyterms",
+ "clip": "d38",
+ "secs": 9.375,
+ "ms": 10291,
+ "usd": 0.0002777777777777778,
+ "text": "Hi Tadhg, the LlamaIndex demo crashed because the Pinecone index was deleted. Can you rebuild it from the Weaviate backup?"
+}

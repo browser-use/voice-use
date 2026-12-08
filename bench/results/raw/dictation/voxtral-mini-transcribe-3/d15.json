@@ -1,0 +1,8 @@
+{
+ "model": "voxtral-mini-transcribe-3",
+ "clip": "d15",
+ "secs": 8.729,
+ "ms": 9496,
+ "usd": 0.0004666664,
+ "text": "Tell Aoife the clerk webhook is failing because Resend rejected the domain. She should add the DKIM record in Cloudflare."
+}

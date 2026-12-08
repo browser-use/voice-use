@@ -1,0 +1,8 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "clip": "d26",
+ "secs": 10.2,
+ "ms": 1673,
+ "usd": 0.0003436,
+ "text": "Can you ask Fly.io to rerun the evals with Kafka turned off? Annika thinks the latency spike is coming from the Debezium connector."
+}

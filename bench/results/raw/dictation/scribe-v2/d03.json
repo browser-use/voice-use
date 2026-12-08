@@ -1,0 +1,8 @@
+{
+ "model": "scribe-v2",
+ "clip": "d03",
+ "secs": 9.844,
+ "ms": 6742,
+ "usd": 0.0005468888888888889,
+ "text": "Quick note for the standup. Katarina fixed the Playwright flake. Joaquin is still blocked on the Vercel preview, and Thandiwe needs access to Grafana"
+}

@@ -1,0 +1,8 @@
+{
+ "model": "voxtral-mini-transcribe-3",
+ "clip": "d49",
+ "secs": 9.8,
+ "ms": 5503,
+ "usd": 0.0005249997,
+ "text": "Tell Bartholomew we'd love to test Vantablock with ClickHouse and Kafka, but the Debezium connector needs a license from Ignatius first."
+}

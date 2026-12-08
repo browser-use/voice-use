@@ -1,0 +1,8 @@
+{
+ "model": "gemini-4-neon",
+ "clip": "d22",
+ "secs": 10.525,
+ "ms": 5630,
+ "usd": 0.00507,
+ "text": "Bun is about twice as fast as pnpm on our monorepo, but Deno still breaks the Vite plugin. Ask Kenji to write that up."
+}

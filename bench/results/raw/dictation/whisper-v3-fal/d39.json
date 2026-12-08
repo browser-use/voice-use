@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3-fal",
+ "clip": "d39",
+ "secs": 9.925,
+ "ms": 5401,
+ "usd": 0.006001318305423668,
+ "text": "Schedule a review with Maximilian, IoDeli, and Solveig on Wednesday to decide between render and fly.io for the NimblePort API."
+}

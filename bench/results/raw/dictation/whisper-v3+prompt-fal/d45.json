@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3+prompt-fal",
+ "clip": "d45",
+ "secs": 9.844,
+ "ms": 14605,
+ "usd": null,
+ "text": "Pinched Oisin about the Hetzner outage in Helsinki. Replicated modal were fine, but the torso edge replicas were down for ten minutes."
+}

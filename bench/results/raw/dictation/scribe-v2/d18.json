@@ -1,0 +1,8 @@
+{
+ "model": "scribe-v2",
+ "clip": "d18",
+ "secs": 10.483,
+ "ms": 8147,
+ "usd": 0.0005823888888888889,
+ "text": "The Pydantic validation error comes from FastAPI, not from LangChain. Yusuf already wrote a fix. It just needs a test in PyTest"
+}

@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3-fal",
+ "clip": "d17",
+ "secs": 8.35,
+ "ms": 4755,
+ "usd": 0.005283788938287717,
+ "text": "Remind me to send Ekaterina the Figma file for the Quillbite landing page, and to ask Tsarina about the Framer pricing."
+}

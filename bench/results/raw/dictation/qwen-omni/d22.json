@@ -1,0 +1,8 @@
+{
+ "model": "qwen-omni",
+ "clip": "d22",
+ "secs": 10.525,
+ "ms": 13636,
+ "usd": 0.00022285,
+ "text": "Bun is about twice as fast as pnpm on our monorepo, but Deno still breaks the Vite plugin. Ask Kenji to write that up."
+}

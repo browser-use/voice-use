@@ -1,0 +1,8 @@
+{
+ "model": "nemotron-3.5-transcribe+context",
+ "clip": "d01",
+ "secs": 10.35,
+ "ms": 731,
+ "usd": 0.000174000348,
+ "text": "Hey Niamh, can you move the Tinnibird pipe to ClickHouse cloud before Thursday? Oluwaseun said the PostHog export is double counting signups again."
+}

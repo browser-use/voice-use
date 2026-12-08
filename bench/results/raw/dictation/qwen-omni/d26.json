@@ -1,0 +1,8 @@
+{
+ "model": "qwen-omni",
+ "clip": "d26",
+ "secs": 10.2,
+ "ms": 12828,
+ "usd": 0.00019324,
+ "text": "Can you ask Thiago to rerun the eval with Kafka turned off? Annika thinks the latency spike is coming from the Debezium connector."
+}

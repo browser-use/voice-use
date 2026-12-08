@@ -1,0 +1,8 @@
+{
+ "model": "scribe-v2+keyterms",
+ "clip": "d08",
+ "secs": 10.9,
+ "ms": 341,
+ "usd": 0.0007569444444444444,
+ "text": "The Datadog monitor fired again because the Upstash Redis instance hit its connection limit. Ping Radoslaw and open a ticket in Linear."
+}

@@ -1,0 +1,7 @@
+!*.m4a
+!*.jsonl
+.env
+.cache/
+data/earnings/audio/
+node_modules/
+*.log

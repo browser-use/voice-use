@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3+prompt-fal",
+ "clip": "e03",
+ "secs": 15,
+ "ms": 6519,
+ "usd": null,
+ "text": "Lee,"
+}

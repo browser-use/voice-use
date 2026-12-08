@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3+prompt-fal",
+ "clip": "e60",
+ "secs": 15,
+ "ms": 2803,
+ "usd": null,
+ "text": "Since its launch, Cyberpunk 2077 has already been significantly improved, which is, for example, reflected by the increasingly positive sentiment surrounding it on Steam."
+}

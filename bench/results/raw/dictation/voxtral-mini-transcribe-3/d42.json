@@ -1,0 +1,8 @@
+{
+ "model": "voxtral-mini-transcribe-3",
+ "clip": "d42",
+ "secs": 8.044,
+ "ms": 5705,
+ "usd": 0.0004666664,
+ "text": "Can you ask Wiremu to check the Sentry alerts? Something in the Hono router is throwing since Rasmus upgraded Drizzle."
+}

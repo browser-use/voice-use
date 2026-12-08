@@ -1,0 +1,8 @@
+{
+ "model": "nemotron-3.5-transcribe+context",
+ "clip": "d59",
+ "secs": 9.425,
+ "ms": 2134,
+ "usd": 0.0001583604,
+ "text": "Hi Solveig, Lumora's editable base has the wrong stripe IDs. Could you and Osvaldo fix them before Valentina runs the export?"
+}

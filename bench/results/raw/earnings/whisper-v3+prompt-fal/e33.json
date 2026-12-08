@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3+prompt-fal",
+ "clip": "e33",
+ "secs": 15,
+ "ms": 3767,
+ "usd": null,
+ "text": "from Alantra. Please go ahead with your question. Hello. Thank you very much for the presentation. I have three questions, if I may. First is on occupancy in offices. So I don't know, so you've given a lot of information about"
+}

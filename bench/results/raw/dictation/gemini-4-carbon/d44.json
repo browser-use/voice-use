@@ -1,0 +1,8 @@
+{
+ "model": "gemini-4-carbon",
+ "clip": "d44",
+ "secs": 8.975,
+ "ms": 5604,
+ "usd": 0.004108,
+ "text": "Hey Benoit, the Cursor rules file in the monorepo is out of date. Copy the one Ingrid wrote for the Zed setup."
+}

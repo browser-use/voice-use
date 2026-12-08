@@ -1,0 +1,8 @@
+{
+ "model": "nemotron-omni",
+ "clip": "d38",
+ "secs": 9.375,
+ "ms": 4564,
+ "usd": null,
+ "text": "Hi Tadhg, the LlamaIndex demo crashed because the Pinecone index was deleted. Can you rebuild it from the Weaviate backup?"
+}

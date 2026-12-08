@@ -1,0 +1,8 @@
+{
+ "model": "qwen3-asr+context",
+ "clip": "d55",
+ "secs": 10.2,
+ "ms": 7943,
+ "usd": 0.00007722,
+ "text": "Radoslav says the Electron build is too big. Lea Cadia suggested Tori, and Florentina wants to try a native SwiftUI version instead."
+}

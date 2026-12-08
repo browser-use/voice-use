@@ -1,0 +1,8 @@
+{
+ "model": "qwen-omni",
+ "clip": "d11",
+ "secs": 9.925,
+ "ms": 11258,
+ "usd": 0.00047571,
+ "text": "Note to self: rewrite the onboarding in SwiftUI, test it on TestFlight, and ask ILS to record a demo with Ghostty and Zed side by side."
+}

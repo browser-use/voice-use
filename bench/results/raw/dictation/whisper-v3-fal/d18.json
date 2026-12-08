@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3-fal",
+ "clip": "d18",
+ "secs": 10.483,
+ "ms": 4777,
+ "usd": 0.005308318372501445,
+ "text": "The Pydantic validation error comes from FastAPI, not from Langchain. Yusuf already wrote a fix. It just needs a test in PyTest."
+}

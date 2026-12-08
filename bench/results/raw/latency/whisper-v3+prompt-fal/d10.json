@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3+prompt-fal",
+ "clip": "d10",
+ "secs": 10,
+ "ms": 863,
+ "usd": null,
+ "text": "Can someone check why the modal job keeps timing out? Replicate was faster last week, and Hugging Face Inference is cheaper now."
+}

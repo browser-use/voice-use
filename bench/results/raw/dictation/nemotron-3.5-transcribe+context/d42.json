@@ -1,0 +1,8 @@
+{
+ "model": "nemotron-3.5-transcribe+context",
+ "clip": "d42",
+ "secs": 8.044,
+ "ms": 6514,
+ "usd": 0.0001356002712,
+ "text": "Can you ask Wiremu to check the Sentry alerts? Something in the Anno router is throwing since Rasmus upgraded Drizzle."
+}

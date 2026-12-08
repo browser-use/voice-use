@@ -1,0 +1,8 @@
+{
+ "model": "scribe-v2+keyterms",
+ "clip": "d25",
+ "secs": 8.725,
+ "ms": 17317,
+ "usd": 0.0006059027777777778,
+ "text": "Follow up with Chidinma about the Airtable export and ask Lars whether Retool can read directly from the ClickHouse cluster"
+}

@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3+prompt-fal",
+ "clip": "e17",
+ "secs": 15,
+ "ms": 11908,
+ "usd": null,
+ "text": "Hello and welcome to the Repsol's third quarter 2021 results conference call. Today's conference will be conducted by Mr. Josu Joni Mas, a CEO, and a brief introduction will be given by Mr. Josu."
+}

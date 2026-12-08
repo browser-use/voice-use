@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3+prompt-fal",
+ "clip": "e43",
+ "secs": 15,
+ "ms": 10604,
+ "usd": null,
+ "text": "Mr. Paweł Gruza, Vice President for Foreign Assets, and Mr. Andrzej Kensbok, Vice President for Finance."
+}

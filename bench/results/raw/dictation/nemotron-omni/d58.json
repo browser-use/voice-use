@@ -1,0 +1,8 @@
+{
+ "model": "nemotron-omni",
+ "clip": "d58",
+ "secs": 10.3,
+ "ms": 3427,
+ "usd": null,
+ "text": "Ask Xiaoling and Yusuf to benchmark Hono versus FastAPI on Bun and to post the numbers in the Slack channel by tonight."
+}

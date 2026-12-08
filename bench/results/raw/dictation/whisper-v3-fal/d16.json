@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3-fal",
+ "clip": "d16",
+ "secs": 10.375,
+ "ms": 5198,
+ "usd": 0.005775893231299507,
+ "text": "Message for Benedict. Nimbleport wants the Terraform module open-sourced, but Quabna thinks we should wait until the Pulumi port is done."
+}

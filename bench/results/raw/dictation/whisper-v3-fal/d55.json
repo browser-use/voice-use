@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3-fal",
+ "clip": "d55",
+ "secs": 10.2,
+ "ms": 4941,
+ "usd": 0.005489545805489813,
+ "text": "Radislaw says the electron build is too big. Liocadia suggested Tori, and Florentina wants to try a native SwiftUI version instead."
+}

@@ -1,0 +1,8 @@
+{
+ "model": "scribe-v2+keyterms",
+ "clip": "d13",
+ "secs": 9.375,
+ "ms": 9121,
+ "usd": 0.0006510416666666666,
+ "text": "Siddharth and Leocadia are pairing on the Kubernetes upgrade. Please don't deploy anything to the Fly.io cluster until they say so."
+}

@@ -1,0 +1,8 @@
+{
+ "model": "voxtral-small",
+ "clip": "d23",
+ "secs": 9.325,
+ "ms": 13445,
+ "usd": 0.0009796,
+ "text": "Svetlana asked if we can ship the Tauri app before the Electron one. I said yes, as long as Gwendolyn signs off on the Sentry setup."
+}

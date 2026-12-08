@@ -1,0 +1,8 @@
+{
+ "model": "gemini-4-neon",
+ "clip": "d36",
+ "secs": 7.661,
+ "ms": 4235,
+ "usd": 0.004719,
+ "text": "Mention in the changelog that Ghostty and Raycast are supported, and thank Eamon and Marisol for the Svelte rewrite."
+}

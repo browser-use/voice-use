@@ -1,0 +1,8 @@
+{
+ "model": "nemotron-omni",
+ "clip": "d42",
+ "secs": 8.044,
+ "ms": 9054,
+ "usd": null,
+ "text": "Can you ask Wiremu to check the sentry alerts? Something in the Anno router is throwing since Rasmus upgraded Drizzle."
+}

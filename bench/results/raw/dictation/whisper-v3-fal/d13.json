@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3-fal",
+ "clip": "d13",
+ "secs": 9.375,
+ "ms": 2566,
+ "usd": 0.002850636950491831,
+ "text": "Siddharth and Leocadia are pairing on the Kubernetes upgrade. Please don't deploy anything to the FlyIO cluster until they say so."
+}

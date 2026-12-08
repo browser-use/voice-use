@@ -1,0 +1,8 @@
+{
+ "model": "voxtral-small",
+ "clip": "d22",
+ "secs": 10.525,
+ "ms": 10942,
+ "usd": 0.0010322,
+ "text": "Bun is about twice as fast as pnpm on our monorepo, but Deno still breaks the Vite plugin. Ask Kenji to write that up."
+}

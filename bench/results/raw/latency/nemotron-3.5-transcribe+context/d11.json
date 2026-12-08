@@ -1,0 +1,8 @@
+{
+ "model": "nemotron-3.5-transcribe+context",
+ "clip": "d11",
+ "secs": 9.925,
+ "ms": 407,
+ "usd": 0.00016735815,
+ "text": "Note to self, rewrite the onboarding in SwiftUI, test it on TestFlight, and ask Ilse to record a demo with Ghostly and Zed side by side."
+}

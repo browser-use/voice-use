@@ -1,0 +1,8 @@
+{
+ "model": "voxtral-small",
+ "clip": "d25",
+ "secs": 8.725,
+ "ms": 14934,
+ "usd": 0.0008769,
+ "text": "Follow up with Chidinma about the Airtable export and ask Lars whether Retool can read directly from the ClickHouse cluster."
+}

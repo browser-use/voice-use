@@ -1,0 +1,8 @@
+{
+ "model": "qwen-omni",
+ "clip": "d10",
+ "secs": 10,
+ "ms": 2766,
+ "usd": 0.00018431,
+ "text": "Can someone check why the Modal job keeps timing out? Replicate was faster last week, and Hugging Face inference is cheaper now."
+}

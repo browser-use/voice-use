@@ -1,0 +1,8 @@
+{
+ "model": "qwen3-asr+context",
+ "clip": "d29",
+ "secs": 8.775,
+ "ms": 8652,
+ "usd": 0.00006669,
+ "text": "The Puppeteer scraper got blocked by Cloudflare again. Ask Hunmu if the browser-based trial is still active; otherwise, use Steel."
+}

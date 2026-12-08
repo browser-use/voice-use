@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3+prompt-fal",
+ "clip": "e41",
+ "secs": 15,
+ "ms": 3952,
+ "usd": null,
+ "text": "and many more."
+}

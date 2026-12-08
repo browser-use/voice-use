@@ -1,0 +1,8 @@
+{
+ "model": "qwen3-asr+context",
+ "clip": "d45",
+ "secs": 9.844,
+ "ms": 5999,
+ "usd": 0.00007452,
+ "text": "Pinged Oyson about the Hetsner outage in Helsinki. Replicate and Modal were fine, but the Turso Edge replicas were down for 10 minutes."
+}

@@ -1,0 +1,8 @@
+{
+ "model": "voxtral-mini-transcribe-3",
+ "clip": "d37",
+ "secs": 8.75,
+ "ms": 7276,
+ "usd": 0.0004666664,
+ "text": "Ask Nkechi to compare Whisper, Deepgram, and AssemblyAI on the Guadalajara recordings, and put the results in Notion."
+}

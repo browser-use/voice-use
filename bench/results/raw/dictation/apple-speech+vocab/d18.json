@@ -1,0 +1,1 @@
+{"clip":"d18","model":"apple-speech+vocab","ms":649,"secs":10.483,"text":"The pedantic validation error comes from fast API not from LangChain Yusuf already wrote a fix. It just needs a test in pytest.","usd":0}

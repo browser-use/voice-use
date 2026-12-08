@@ -1,0 +1,8 @@
+{
+ "model": "voxtral-small",
+ "clip": "d26",
+ "secs": 10.2,
+ "ms": 13357,
+ "usd": 0.0010778,
+ "text": "Can you ask Thiago to rerun the eval with Kafka turned off? Annika thinks the latency spike is coming from the Debezium connector."
+}

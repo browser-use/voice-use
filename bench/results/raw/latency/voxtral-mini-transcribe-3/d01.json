@@ -1,0 +1,8 @@
+{
+ "model": "voxtral-mini-transcribe-3",
+ "clip": "d01",
+ "secs": 10.35,
+ "ms": 625,
+ "usd": 0.000583333,
+ "text": "Hey Niamh, can you move the Tinybird pipe to ClickHouse Cloud before Thursday? Oluwaseun said the PostHog export is double counting signups again."
+}

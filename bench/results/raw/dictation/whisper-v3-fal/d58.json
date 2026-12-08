@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3-fal",
+ "clip": "d58",
+ "secs": 10.3,
+ "ms": 10927,
+ "usd": 0.012141488409184364,
+ "text": "Ask Zioling and Yusuf to benchmark Hone Oversus Fast API on Bunn and to post the numbers in the Slack channel by tonight."
+}

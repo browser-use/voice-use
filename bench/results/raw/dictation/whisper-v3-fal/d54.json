@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3-fal",
+ "clip": "d54",
+ "secs": 8.172,
+ "ms": 5636,
+ "usd": 0.006262464174864639,
+ "text": "Can we get Peter Jan and Ekaterina on a call about the post hog feature flags? Nimbleport is seeing the old onboarding again."
+}

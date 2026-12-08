@@ -1,0 +1,8 @@
+{
+ "model": "gpt-audio-mini",
+ "clip": "d11",
+ "secs": 9.925,
+ "ms": 14344,
+ "usd": 0.0005538,
+ "text": "Note to self: Rewrite the onboarding in SwiftUI, test it on TestFlight, and ask Kills to record a demo with Ghostty and Zed side by side."
+}

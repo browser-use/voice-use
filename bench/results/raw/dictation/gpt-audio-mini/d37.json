@@ -1,0 +1,8 @@
+{
+ "model": "gpt-audio-mini",
+ "clip": "d37",
+ "secs": 8.75,
+ "ms": 8240,
+ "usd": 0.000525,
+ "text": "Ask Nketiah to compare Whisper, Deepgram, and AssemblyAI on the Guadalajara recordings and put the results in Notion."
+}

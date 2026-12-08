@@ -1,0 +1,8 @@
+{
+ "model": "qwen3-asr+context",
+ "clip": "e25",
+ "secs": 15,
+ "ms": 6922,
+ "usd": 0.0001134,
+ "text": "Good afternoon. This is the crosscall conference operator. Welcome and thank you for joining the Generali Group nine months 2021 results conference call. As a reminder, all participants are listen only mode."
+}

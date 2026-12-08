@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3+prompt-fal",
+ "clip": "d15",
+ "secs": 8.729,
+ "ms": 3595,
+ "usd": null,
+ "text": "Tell Aoife the Clark webhook is failing because Resend rejected the domain. She should add the DKIM record in Cloudflare."
+}

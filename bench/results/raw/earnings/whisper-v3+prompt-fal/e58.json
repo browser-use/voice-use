@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3+prompt-fal",
+ "clip": "e58",
+ "secs": 15,
+ "ms": 3326,
+ "usd": null,
+ "text": "Thank you. Thank you, everybody, for joining us at this call dedicated to RusHydro Group communications."
+}

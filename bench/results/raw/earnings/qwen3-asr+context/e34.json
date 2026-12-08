@@ -1,0 +1,8 @@
+{
+ "model": "qwen3-asr+context",
+ "clip": "e34",
+ "secs": 15,
+ "ms": 7310,
+ "usd": 0.0001134,
+ "text": "We have a new question, and it comes in the line of Barth Gaisens from Morgan Stanley. Please go ahead. Hi, Ismail. It's Barth from Morgan Stanley. Thank you for the presentation. I just wanted to follow up on your comments."
+}

@@ -1,0 +1,8 @@
+{
+ "model": "nemotron-3.5-transcribe+context",
+ "clip": "d45",
+ "secs": 9.844,
+ "ms": 5151,
+ "usd": 0.0003308688,
+ "text": "Pinged Oysen about the Hetzner outage in Helsinki. Replicate and Modal were fine, but the Terzo edge replicas were down for ten minutes."
+}

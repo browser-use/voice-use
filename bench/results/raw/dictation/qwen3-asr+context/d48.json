@@ -1,0 +1,8 @@
+{
+ "model": "qwen3-asr+context",
+ "clip": "d48",
+ "secs": 8.811,
+ "ms": 6654,
+ "usd": 0.00006696,
+ "text": "Reminder: Grzegorz and Paloma are presenting the Zentrix case study. Then Tobias demos the Raycast extension."
+}

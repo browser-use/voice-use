@@ -1,0 +1,8 @@
+{
+ "model": "gpt-audio-mini",
+ "clip": "d25",
+ "secs": 8.725,
+ "ms": 10621,
+ "usd": 0.000525,
+ "text": "Follow up with Chidinma about the irritable export and ask Lars whether Retool can read directly from the ClickHouse cluster."
+}

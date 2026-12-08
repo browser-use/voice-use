@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3+prompt-fal",
+ "clip": "d31",
+ "secs": 9.9,
+ "ms": 8718,
+ "usd": null,
+ "text": "Hey Cormac, Gusto rejected the payroll file for Eindhoven. Rippling might be easier. Can you ask Valentina what she used at Kaisenle?"
+}

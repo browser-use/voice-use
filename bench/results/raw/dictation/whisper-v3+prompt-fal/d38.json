@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3+prompt-fal",
+ "clip": "d38",
+ "secs": 9.375,
+ "ms": 5082,
+ "usd": null,
+ "text": "Hi Tadg, the Llama Index demo crashed because the Painkun Index was deleted. Can you rebuild it from the Weeviate backup?"
+}

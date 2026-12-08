@@ -1,0 +1,8 @@
+{
+ "model": "gemini-4-hydrogen",
+ "clip": "d11",
+ "secs": 9.925,
+ "ms": 15883,
+ "usd": 0.002394,
+ "text": "Note to self: rewrite the onboarding in SwiftUI, test it on TestFlight, and ask Ilse to record a demo with Ghostty and Zed side by side."
+}

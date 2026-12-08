@@ -1,0 +1,8 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "clip": "d10",
+ "secs": 10,
+ "ms": 2088,
+ "usd": 0.0003318,
+ "text": "Can someone check why the Modal job keeps timing out? Replicate was faster last week, and Hugging Face inference is cheaper now."
+}

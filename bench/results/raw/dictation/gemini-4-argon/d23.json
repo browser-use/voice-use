@@ -1,0 +1,8 @@
+{
+ "model": "gemini-4-argon",
+ "clip": "d23",
+ "secs": 9.325,
+ "ms": 3756,
+ "usd": 0.00432,
+ "text": "Svetlana asked if we can ship the Tauri app before the Electron one. I said yes, as long as Gwendolyn signs off on the Sentry setup."
+}

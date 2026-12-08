@@ -1,0 +1,8 @@
+{
+ "model": "nemotron-3.5-transcribe+context",
+ "clip": "d04",
+ "secs": 10.4,
+ "ms": 650,
+ "usd": 0.0001752003504,
+ "text": "Draft an email to sebastian at fennex saying we can do the pilot in eindhoven next month if lumora signs the data agreement."
+}

@@ -1,0 +1,8 @@
+{
+ "model": "scribe-v3+keyterms",
+ "clip": "d42",
+ "secs": 8.044,
+ "ms": 6245,
+ "usd": 0.0005586111111111112,
+ "text": "Can you ask Wiremu to check the Sentry alerts? Something in the Hono router is throwing since Rasmus upgraded Drizzle."
+}

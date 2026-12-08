@@ -1,0 +1,8 @@
+{
+ "model": "mai-transcribe-2+keyterms",
+ "clip": "d41",
+ "secs": 9.3,
+ "ms": 6171,
+ "usd": 0.0002777777777777778,
+ "text": "Tell Chiara that Brightwave wants an on-prem install in Zurich, and ask if Kubernetes plus Tailscale is enough for their security team."
+}

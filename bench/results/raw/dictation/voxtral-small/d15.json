@@ -1,0 +1,8 @@
+{
+ "model": "voxtral-small",
+ "clip": "d15",
+ "secs": 8.729,
+ "ms": 11384,
+ "usd": 0.0008835,
+ "text": "Hey Oluwaseun, I'm having trouble with the Clerk webhook. It's failing because Resend rejected the domain. I think Aoife needs to add the DKIM record in Cloudflare. Can you help me with that?"
+}

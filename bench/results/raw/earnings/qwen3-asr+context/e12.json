@@ -1,0 +1,8 @@
+{
+ "model": "qwen3-asr+context",
+ "clip": "e12",
+ "secs": 15,
+ "ms": 11950,
+ "usd": 0.0001134,
+ "text": "Its ratings currently stand at 4.5 on App Store and 4.1 on Google Play. Regular users as well as experts point to, among others, strong focus on storytelling."
+}

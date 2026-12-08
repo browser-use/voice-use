@@ -1,0 +1,8 @@
+{
+ "model": "voxtral-mini-transcribe-3",
+ "clip": "d45",
+ "secs": 9.844,
+ "ms": 4983,
+ "usd": 0.0005249997,
+ "text": "Pinged Oisin about the Hetzner outage in Helsinki. Replicate and Modal were fine, but the Turso Edge replicas were down for 10 minutes."
+}

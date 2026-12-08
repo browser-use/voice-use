@@ -1,0 +1,8 @@
+{
+ "model": "qwen3-asr+context",
+ "clip": "d42",
+ "secs": 8.044,
+ "ms": 7379,
+ "usd": 0.0000610125,
+ "text": "Can you ask Wiremu to check the Sentry alerts? Something in the Ono router is throwing since Rasmu's upgraded drizzle."
+}

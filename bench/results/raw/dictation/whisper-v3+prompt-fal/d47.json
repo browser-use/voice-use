@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3+prompt-fal",
+ "clip": "d47",
+ "secs": 9.8,
+ "ms": 10974,
+ "usd": null,
+ "text": "Ask Ulreich whether Kaisenle's data can stay in Frankfurt. If not, we need a neon branch in Ljubljana, which Saoirse says is not available."
+}

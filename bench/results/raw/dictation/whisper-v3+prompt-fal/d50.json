@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3+prompt-fal",
+ "clip": "d50",
+ "secs": 8.925,
+ "ms": 5516,
+ "usd": null,
+ "text": "Remind me to wish Precious and Henrike happy birthday and to order the Brightwave hoodies through Printful before Friday."
+}

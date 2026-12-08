@@ -1,0 +1,8 @@
+{
+ "model": "mai-transcribe-2+keyterms",
+ "clip": "d40",
+ "secs": 11.225,
+ "ms": 7777,
+ "usd": 0.0003333333333333333,
+ "text": "Quick update: the Mintlify docs are live, the Algolia index is rebuilt, and Gwendolyn fixed the Vercel redirect for the old Docusaurus links."
+}

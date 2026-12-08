@@ -1,0 +1,8 @@
+{
+ "model": "nemotron-3.5-transcribe+context",
+ "clip": "d56",
+ "secs": 10.025,
+ "ms": 4262,
+ "usd": 0.0003368628,
+ "text": "Draft a reply to Hamish Yes, Phoenix can join the Datadog pilot, but only after Siddharth finishes the Grafana migration."
+}

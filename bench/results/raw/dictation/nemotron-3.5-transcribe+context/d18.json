@@ -1,0 +1,8 @@
+{
+ "model": "nemotron-3.5-transcribe+context",
+ "clip": "d18",
+ "secs": 10.483,
+ "ms": 11159,
+ "usd": 0.0001764003528,
+ "text": "The pedantic validation error comes from FastAPI, not from LangChain. Yusuf already wrote a fix. It just needs a test in pytest."
+}

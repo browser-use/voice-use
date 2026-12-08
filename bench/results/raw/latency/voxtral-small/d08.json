@@ -1,0 +1,8 @@
+{
+ "model": "voxtral-small",
+ "clip": "d08",
+ "secs": 10.9,
+ "ms": 695,
+ "usd": 0.00101938,
+ "text": "The Datadog monitor fired again because the Upstash Redis instance hit its connection limit. Ping Radoslaw and open a ticket in Linear."
+}

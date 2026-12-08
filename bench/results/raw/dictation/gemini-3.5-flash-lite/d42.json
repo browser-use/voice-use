@@ -1,0 +1,8 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "clip": "d42",
+ "secs": 8.044,
+ "ms": 2081,
+ "usd": 0.0003174,
+ "text": "Can you ask Wyrmwood to check the Sentry alerts? Something in the Ono router is throwing since Rasmus upgraded Drizzle."
+}

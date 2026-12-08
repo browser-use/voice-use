@@ -1,0 +1,8 @@
+{
+ "model": "gemini-4-hydrogen",
+ "clip": "d18",
+ "secs": 10.483,
+ "ms": 14183,
+ "usd": 0.0024975,
+ "text": "The Pydantic validation error comes from FastAPI, not from LangChain. Yusuf already wrote a fix. It just needs a test in pytest."
+}

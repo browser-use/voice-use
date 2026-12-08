@@ -1,0 +1,8 @@
+{
+ "model": "nemotron-3.5-transcribe+context",
+ "clip": "d38",
+ "secs": 9.375,
+ "ms": 7523,
+ "usd": 0.0001578003156,
+ "text": "Hi Tag, the LlamaIndex demo crashed because the Pinecone index was deleted. Can you rebuild it from the Weaviate backup?"
+}

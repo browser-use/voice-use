@@ -1,0 +1,8 @@
+{
+ "model": "mai-transcribe-2+keyterms",
+ "clip": "d44",
+ "secs": 8.975,
+ "ms": 4908,
+ "usd": 0.0002777777777777778,
+ "text": "Hey Benoit, the Cursor rules file in the Mono repo is out of date. Copy the one Ingrid wrote for the Zed setup."
+}

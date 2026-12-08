@@ -1,0 +1,8 @@
+{
+ "model": "nemotron-3.5-transcribe+context",
+ "clip": "d36",
+ "secs": 7.661,
+ "ms": 6706,
+ "usd": 0.0001295676,
+ "text": "Mention in the changelog that Ghosty and Raycast are supported, and thank Eamon and Marisol for the Svelte rewrite."
+}

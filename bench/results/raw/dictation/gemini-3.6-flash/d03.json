@@ -1,0 +1,8 @@
+{
+ "model": "gemini-3.6-flash",
+ "clip": "d03",
+ "secs": 9.844,
+ "ms": 2899,
+ "usd": 0.00079725,
+ "text": "Quick note for the standup. Kateryna fixed the Playwright flake, Joaquin is still blocked on the Vercel preview, and Thandiwe needs access to Grafana."
+}

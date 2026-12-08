@@ -1,0 +1,8 @@
+{
+ "model": "gemini-3.7-flash",
+ "clip": "d59",
+ "secs": 9.425,
+ "ms": 2930,
+ "usd": 0.0007665,
+ "text": "Hi Solveig, Lumora's Airtable base has the wrong Stripe IDs. Could you and Osvaldo fix them before Valentina runs the export?"
+}

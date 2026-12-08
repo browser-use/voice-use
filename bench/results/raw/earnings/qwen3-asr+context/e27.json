@@ -1,0 +1,8 @@
+{
+ "model": "qwen3-asr+context",
+ "clip": "e27",
+ "secs": 15,
+ "ms": 8305,
+ "usd": 0.0001134,
+ "text": "I would like to turn the conference over to Mr. Carlo Rosa, CEO of Dassault. Please go ahead, sir. Thank you, operator, and good morning or good afternoon to all the participants. To the"
+}

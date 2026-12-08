@@ -1,0 +1,8 @@
+{
+ "model": "gpt-audio-mini",
+ "clip": "d20",
+ "secs": 11.05,
+ "ms": 13208,
+ "usd": 0.0005604,
+ "text": "Ask Lorcan if the Postgres replica in Frankfurt is still lagging. If it is, Siobhan wants to fail over to the Hetzner box in Helsinki."
+}

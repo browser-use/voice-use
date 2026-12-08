@@ -1,0 +1,8 @@
+{
+ "model": "mai-transcribe-2+keyterms",
+ "clip": "d26",
+ "secs": 10.2,
+ "ms": 10402,
+ "usd": 0.00030555555555555555,
+ "text": "Can you ask Thiago to rerun the eval with Kafka turned off? Annika thinks the latency spike is coming from the Debezium connector."
+}

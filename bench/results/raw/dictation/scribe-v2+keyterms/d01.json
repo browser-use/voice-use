@@ -1,0 +1,8 @@
+{
+ "model": "scribe-v2+keyterms",
+ "clip": "d01",
+ "secs": 10.35,
+ "ms": 6196,
+ "usd": 0.00071875,
+ "text": "Hey, Niamh, can you move the Tinybird pipe to ClickHouse Cloud before Thursday? Oluwaseun said the PostHog export is double-counting signups again."
+}

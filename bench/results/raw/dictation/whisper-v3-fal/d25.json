@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3-fal",
+ "clip": "d25",
+ "secs": 8.725,
+ "ms": 4366,
+ "usd": 0.004851241038209185,
+ "text": "Follow up with Chittima about the Airtable export and ask Lars whether Retool can read directly from the ClickHouse cluster."
+}

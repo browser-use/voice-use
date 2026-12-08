@@ -1,0 +1,8 @@
+{
+ "model": "qwen-omni",
+ "clip": "d02",
+ "secs": 10.675,
+ "ms": 4214,
+ "usd": 0.00019982,
+ "text": "Reminder for tomorrow: call Wojciech about the Hetzner invoice, then review Priyanka Raghunathan's pull request on the Supabase migration."
+}

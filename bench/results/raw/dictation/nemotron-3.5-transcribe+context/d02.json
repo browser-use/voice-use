@@ -1,0 +1,8 @@
+{
+ "model": "nemotron-3.5-transcribe+context",
+ "clip": "d02",
+ "secs": 10.675,
+ "ms": 7301,
+ "usd": 0.0001794003588,
+ "text": "Reminder for tomorrow, call Oluwaseun about the Hetzner invoice, then review Priyanka Raghunathan's pull request on the Supabase migration."
+}

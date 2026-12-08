@@ -1,0 +1,8 @@
+{
+ "model": "scribe-v2",
+ "clip": "d41",
+ "secs": 9.3,
+ "ms": 6639,
+ "usd": 0.0005166666666666667,
+ "text": "Tell Chiara that Brightwave wants an on-prem install in Zurich and ask if Kubernetes plus Tailscale is enough for their security team."
+}

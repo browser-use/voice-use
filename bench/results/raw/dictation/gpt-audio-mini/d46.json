@@ -1,0 +1,8 @@
+{
+ "model": "gpt-audio-mini",
+ "clip": "d46",
+ "secs": 9.675,
+ "ms": 6943,
+ "usd": 0.0005376,
+ "text": "Please thank Adis for the Figma prototype. Mikkel will turn it into SwiftUI and will put a TestFlight build out by Monday."
+}

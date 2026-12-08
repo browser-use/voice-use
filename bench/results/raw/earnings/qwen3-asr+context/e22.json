@@ -1,0 +1,8 @@
+{
+ "model": "qwen3-asr+context",
+ "clip": "e22",
+ "secs": 15,
+ "ms": 8116,
+ "usd": 0.0001134,
+ "text": "Such as the following: the closing of Esso's acquisition and the first consolidation of its financial results into the results of the Ecopetrol Group, materialising this transformational step in our energy transition and decarbonisation programme."
+}

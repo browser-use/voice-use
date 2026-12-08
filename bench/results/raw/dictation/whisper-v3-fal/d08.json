@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3-fal",
+ "clip": "d08",
+ "secs": 10.9,
+ "ms": 1258,
+ "usd": 0.001397706724673758,
+ "text": "The Datadog monitor fired again because the Upstash Riddies instance hit its connection limit. Ping Raiderslaw and open a ticket in Linear."
+}

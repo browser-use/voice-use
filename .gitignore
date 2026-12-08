@@ -1,0 +1,9 @@
+.build/
+dist/
+*.m4a
+*.jsonl
+.DS_Store
+config.json
+elevenlabs.json
+levels*.txt
+*.levels.txt

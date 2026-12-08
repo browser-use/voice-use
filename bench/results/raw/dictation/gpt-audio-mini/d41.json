@@ -1,0 +1,8 @@
+{
+ "model": "gpt-audio-mini",
+ "clip": "d41",
+ "secs": 9.3,
+ "ms": 8041,
+ "usd": 0.0005328,
+ "text": "Tell Chiara that Brightwave wants an on-prem install in Zurich and ask if Kubernetes plus Tailscale is enough for their security team."
+}

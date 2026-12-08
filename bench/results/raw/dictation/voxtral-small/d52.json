@@ -1,0 +1,8 @@
+{
+ "model": "voxtral-small",
+ "clip": "d52",
+ "secs": 10.225,
+ "ms": 5826,
+ "usd": 0.0010772,
+ "text": "The playwright tests pass locally but fail on blacksmith runners. Ask joaquin if it's the chromium version or the pnpm cache."
+}

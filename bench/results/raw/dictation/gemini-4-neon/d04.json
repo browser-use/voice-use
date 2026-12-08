@@ -1,0 +1,8 @@
+{
+ "model": "gemini-4-neon",
+ "clip": "d04",
+ "secs": 10.4,
+ "ms": 6283,
+ "usd": 0.006279,
+ "text": "Draft an email to Sebastiaan at Fennix, saying we can do the pilot in Eindhoven next month if Lumora signs the data agreement."
+}

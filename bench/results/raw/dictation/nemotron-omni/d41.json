@@ -1,0 +1,8 @@
+{
+ "model": "nemotron-omni",
+ "clip": "d41",
+ "secs": 9.3,
+ "ms": 4286,
+ "usd": null,
+ "text": "Tell Chiara that Brightwave wants an on-prem install in Zurich, and ask if Kubernetes plus Tailscale is enough for their security team."
+}

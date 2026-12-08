@@ -1,0 +1,8 @@
+{
+ "model": "gpt-audio-mini",
+ "clip": "d58",
+ "secs": 10.3,
+ "ms": 4969,
+ "usd": 0.0005346,
+ "text": "Ask Xiaoling and Yusuf to benchmark Hono versus FastAPI on Bun and to post the numbers in the Slack channel by tonight."
+}

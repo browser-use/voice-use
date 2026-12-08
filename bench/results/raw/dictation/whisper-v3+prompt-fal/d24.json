@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3+prompt-fal",
+ "clip": "d24",
+ "secs": 7.325,
+ "ms": 13935,
+ "usd": null,
+ "text": "Tell Pieter-Jan that the Anthropic and Mistral Keys are in the vault, and that perplexity is only for the research agent."
+}

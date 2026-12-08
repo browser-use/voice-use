@@ -1,0 +1,8 @@
+{
+ "model": "nemotron-omni",
+ "clip": "d49",
+ "secs": 9.8,
+ "ms": 4884,
+ "usd": null,
+ "text": "Tell Bartholomew we'd love to test Vantablock with ClickHouse and Kafka, but the Debezium connector needs a license from Ignatius first."
+}

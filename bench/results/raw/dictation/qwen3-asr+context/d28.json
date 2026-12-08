@@ -1,0 +1,8 @@
+{
+ "model": "qwen3-asr+context",
+ "clip": "d28",
+ "secs": 9.425,
+ "ms": 10874,
+ "usd": 0.00007128,
+ "text": "Please add Imogen Featherstonehall to the Slack channel for Phoenix, and give Bao Nuyan viewer access to the Graffana dashboard."
+}

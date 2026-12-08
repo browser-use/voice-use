@@ -1,0 +1,8 @@
+{
+ "model": "qwen3-asr+context",
+ "clip": "d09",
+ "secs": 8.683,
+ "ms": 394,
+ "usd": 0.00006588,
+ "text": "Gosy wants to switch our docs from Dacosaurus to Mintlify. I think that's fine, but let's keep the Algolia search working."
+}

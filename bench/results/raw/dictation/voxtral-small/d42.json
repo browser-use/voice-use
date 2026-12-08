@@ -1,0 +1,8 @@
+{
+ "model": "voxtral-small",
+ "clip": "d42",
+ "secs": 8.044,
+ "ms": 8115,
+ "usd": 0.0008772,
+ "text": "Can you ask Wiremu to check the Sentry alerts? Something in the Anno router is throwing since Rasmus upgraded Drizzle."
+}

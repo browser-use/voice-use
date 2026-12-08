@@ -1,0 +1,8 @@
+{
+ "model": "gpt-audio-mini",
+ "clip": "d03",
+ "secs": 9.844,
+ "ms": 7469,
+ "usd": 0.0005604,
+ "text": "Quick note for the standup: Kateryna fixed the Playwright flake, Joaquin is still blocked on the Vercel preview, and Thandiwe needs access to Grafana."
+}

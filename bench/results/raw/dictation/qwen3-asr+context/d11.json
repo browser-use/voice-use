@@ -1,0 +1,8 @@
+{
+ "model": "qwen3-asr+context",
+ "clip": "d11",
+ "secs": 9.925,
+ "ms": 11344,
+ "usd": 0.00007533,
+ "text": "Note to self: Rewrite the onboarding in SwiftUI, test it on test flight, and ask Skills to record a demo with Ghosty and Zed side by side."
+}

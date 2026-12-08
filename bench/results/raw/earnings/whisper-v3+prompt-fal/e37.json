@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3+prompt-fal",
+ "clip": "e37",
+ "secs": 15,
+ "ms": 5687,
+ "usd": null,
+ "text": "Arman Arutyunian, HeadHunter Group, 3rd Quarter, 2021, Earnings Call"
+}

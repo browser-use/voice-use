@@ -1,0 +1,8 @@
+{
+ "model": "voxtral-small",
+ "clip": "d36",
+ "secs": 7.661,
+ "ms": 9559,
+ "usd": 0.0007334,
+ "text": "### Changelog\n\n- **New Features:**\n  - Added support for Ghostty and Raycast.\n  - Thank you to Eamon and Marisol for the Svelte rewrite."
+}

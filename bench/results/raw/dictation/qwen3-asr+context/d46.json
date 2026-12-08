@@ -1,0 +1,8 @@
+{
+ "model": "qwen3-asr+context",
+ "clip": "d46",
+ "secs": 9.675,
+ "ms": 7153,
+ "usd": 0.00007344,
+ "text": "Please thank Ades for the Figma prototype. Mickel will turn it into SwiftUI, and we'll put a test flight build out by Monday."
+}

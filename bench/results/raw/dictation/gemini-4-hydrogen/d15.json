@@ -1,0 +1,8 @@
+{
+ "model": "gemini-4-hydrogen",
+ "clip": "d15",
+ "secs": 8.729,
+ "ms": 16299,
+ "usd": 0.0025635,
+ "text": "Tell Aoife the Clerk webhook is failing because Resend rejected the domain. She should add the DKIM record in Cloudflare."
+}

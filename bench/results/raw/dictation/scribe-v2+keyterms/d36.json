@@ -1,0 +1,8 @@
+{
+ "model": "scribe-v2+keyterms",
+ "clip": "d36",
+ "secs": 7.661,
+ "ms": 12278,
+ "usd": 0.0005320138888888888,
+ "text": "Mention in the changelog that Ghostty and Raycast are supported, and thank Eamon and Marisol for the Svelte rewrite"
+}

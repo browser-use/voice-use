@@ -1,0 +1,26 @@
+name: tests
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  test:
+    runs-on: macos-15
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node --test vocab/*.test.mjs
+      - run: swift --version
+      - run: swift build
+      # The bundle must build and carry the audio-input entitlement even with an ad hoc signature.
+      - run: ALLOW_ADHOC=1 scripts/build.sh "ci-$(git rev-parse --short HEAD)" && codesign -d --entitlements - "dist/Voice Use.app" 2>/dev/null | grep -q audio-input
+      - run: scripts/package.sh "ci-$(git rev-parse --short HEAD)"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: VoiceUse-macOS
+          path: dist/VoiceUse-*.zip
+          retention-days: 7
+      - run: swift test

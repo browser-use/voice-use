@@ -1,0 +1,8 @@
+{
+ "model": "qwen-omni",
+ "clip": "d14",
+ "secs": 10.325,
+ "ms": 16323,
+ "usd": 0.00018572,
+ "text": "We should move billing from Stripe Checkout to Ramp for vendors, and ask Deel whether contractors in Guadalajara can be paid in pesos."
+}

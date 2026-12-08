@@ -1,0 +1,8 @@
+{
+ "model": "nemotron-3.5-transcribe+context",
+ "clip": "d10",
+ "secs": 10,
+ "ms": 388,
+ "usd": 0.000167958,
+ "text": "Can someone check why the Modal job keeps timing out? Replicate was faster last week, and Hugging Face inference is cheaper now."
+}

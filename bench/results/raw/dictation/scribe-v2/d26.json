@@ -1,0 +1,8 @@
+{
+ "model": "scribe-v2",
+ "clip": "d26",
+ "secs": 10.2,
+ "ms": 12806,
+ "usd": 0.0005666666666666666,
+ "text": "Can you ask Thiago to rerun the eval with Kafka turned off? Anika thinks the latency spike is coming from the Debezium connector."
+}

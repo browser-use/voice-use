@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3+prompt-fal",
+ "clip": "d05",
+ "secs": 8.1,
+ "ms": 4316,
+ "usd": null,
+ "text": "Ask Xiaoling whether Kaisenli still uses Terso, or if they moved everything to Neon after the outage in March."
+}

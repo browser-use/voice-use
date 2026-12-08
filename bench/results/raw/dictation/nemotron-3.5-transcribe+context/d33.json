@@ -1,0 +1,8 @@
+{
+ "model": "nemotron-3.5-transcribe+context",
+ "clip": "d33",
+ "secs": 9.194,
+ "ms": 7541,
+ "usd": 0.0003092904,
+ "text": "Tell Femi. The X code build fails on the M four because of the Sparcle framework. Jelanta fixed the same thing in the old Tari project."
+}

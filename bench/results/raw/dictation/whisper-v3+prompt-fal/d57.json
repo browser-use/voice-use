@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3+prompt-fal",
+ "clip": "d57",
+ "secs": 7.708,
+ "ms": 3665,
+ "usd": null,
+ "text": "Order a cab to the airport at 6, flight to Rochelavia, Frankfurt. Let Agnieszka know I'll land around noon."
+}

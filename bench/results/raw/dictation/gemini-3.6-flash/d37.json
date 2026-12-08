@@ -1,0 +1,8 @@
+{
+ "model": "gemini-3.6-flash",
+ "clip": "d37",
+ "secs": 8.75,
+ "ms": 2393,
+ "usd": 0.00073575,
+ "text": "Ask Nkechi to compare Whisper, Deepgram, and AssemblyAI on the Guadalajara recordings, and put the results in Notion."
+}

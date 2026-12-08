@@ -1,0 +1,8 @@
+{
+ "model": "nemotron-3.5-transcribe+context",
+ "clip": "d22",
+ "secs": 10.525,
+ "ms": 12442,
+ "usd": 0.000177000354,
+ "text": "Bun is about twice as fast as pnpm on our mono repo, but Deno still breaks the vite plugin. Ask Kenji to write that up."
+}

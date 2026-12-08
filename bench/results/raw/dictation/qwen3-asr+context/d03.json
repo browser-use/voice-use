@@ -1,0 +1,8 @@
+{
+ "model": "qwen3-asr+context",
+ "clip": "d03",
+ "secs": 9.844,
+ "ms": 8920,
+ "usd": 0.00007452,
+ "text": "Quick note for the stand-up. Katarina fixed the playwright flake. Joaquin is still blocked on the Versailles preview, and Thandiwe needs access to Grafana."
+}

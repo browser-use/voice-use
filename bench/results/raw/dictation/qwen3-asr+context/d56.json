@@ -1,0 +1,8 @@
+{
+ "model": "qwen3-asr+context",
+ "clip": "d56",
+ "secs": 10.025,
+ "ms": 8899,
+ "usd": 0.00007587,
+ "text": "Draft a reply to Hamish. Yes, Fenix can join the Data Dog pilot, but only after Siddharth finishes the Graffana migration."
+}

@@ -1,0 +1,8 @@
+{
+ "model": "qwen3-asr+context",
+ "clip": "d59",
+ "secs": 9.425,
+ "ms": 3951,
+ "usd": 0.00007128,
+ "text": "Hi Solveig, Lumera's airtable base has the wrong stripe IDs. Could you and Osvaldo fix them before Valentina runs the export?"
+}

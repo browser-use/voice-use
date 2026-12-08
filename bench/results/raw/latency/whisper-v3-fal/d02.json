@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3-fal",
+ "clip": "d02",
+ "secs": 10.675,
+ "ms": 893,
+ "usd": 0.0009926549529567156,
+ "text": "Reminder for tomorrow, call Wodzic about the Hetzner invoice, then review Priyanka Raghunathan's pull request on the Superbase migration."
+}

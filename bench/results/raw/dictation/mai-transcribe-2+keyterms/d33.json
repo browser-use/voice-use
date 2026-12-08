@@ -1,0 +1,8 @@
+{
+ "model": "mai-transcribe-2+keyterms",
+ "clip": "d33",
+ "secs": 9.194,
+ "ms": 5403,
+ "usd": 0.0002777777777777778,
+ "text": "Tell Femi the Xcode build fails on the M4 because of the Sparkle framework. Jolanta fixed the same thing in the old Tauri project."
+}

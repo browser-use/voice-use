@@ -1,0 +1,8 @@
+{
+ "model": "nemotron-3.5-transcribe+context",
+ "clip": "d08",
+ "secs": 10.9,
+ "ms": 583,
+ "usd": 0.000183000366,
+ "text": "The Datadog monitor fired again because the Upstash Redis instance hit its connection limit. Ping Radoslaw and open a ticket in Linear."
+}

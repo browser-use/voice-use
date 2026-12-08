@@ -1,0 +1,8 @@
+{
+ "model": "qwen3-asr+context",
+ "clip": "d12",
+ "secs": 7.882,
+ "ms": 462,
+ "usd": 0.00005994,
+ "text": "Hi Rianne, thanks for the intro to Vanablock. Could we set up a call with their CTO, Bartholomew Axtorberg, sometime next week?"
+}

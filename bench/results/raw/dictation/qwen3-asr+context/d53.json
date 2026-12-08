@@ -1,0 +1,8 @@
+{
+ "model": "qwen3-asr+context",
+ "clip": "d53",
+ "secs": 8.95,
+ "ms": 6708,
+ "usd": 0.00006777,
+ "text": "Write to Ms. Schterberg that Orbitalis will send the signed DPA by Thursday, and that Ruggieri will handle the Hyderabad office."
+}

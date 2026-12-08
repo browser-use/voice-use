@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3+prompt-fal",
+ "clip": "e20",
+ "secs": 15,
+ "ms": 9396,
+ "usd": null,
+ "text": "I want to turn the presentation to José Humberto Acosta. José? Thank you, Juan Carlos. Now, turning to slide 9, I want to walk you through the evolution of the README program."
+}

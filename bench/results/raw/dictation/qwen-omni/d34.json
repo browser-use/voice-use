@@ -1,0 +1,8 @@
+{
+ "model": "qwen-omni",
+ "clip": "d34",
+ "secs": 10.425,
+ "ms": 7921,
+ "usd": 0.00019418,
+ "text": "Reply to Dmitri. Thanks, we will evaluate Vantablock and Zentrix next quarter. For now, we're staying on Supabase and Upstash."
+}

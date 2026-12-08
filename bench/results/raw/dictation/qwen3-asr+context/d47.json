@@ -1,0 +1,8 @@
+{
+ "model": "qwen3-asr+context",
+ "clip": "d47",
+ "secs": 9.8,
+ "ms": 6768,
+ "usd": 0.00007425,
+ "text": "Ask Ulrich whether Kaisenly's data can stay in Frankfurt. If not, we need a neon branch in Ljubljana, which Seisha says is not available."
+}

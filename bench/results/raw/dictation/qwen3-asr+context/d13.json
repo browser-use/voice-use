@@ -1,0 +1,8 @@
+{
+ "model": "qwen3-asr+context",
+ "clip": "d13",
+ "secs": 9.375,
+ "ms": 11238,
+ "usd": 0.00007101,
+ "text": "Sidarth and Leachadia are paring on the Kubernetes upgrade. Please don't deploy anything to the FlyIO cluster until they say so."
+}

@@ -1,0 +1,8 @@
+{
+ "model": "nemotron-omni",
+ "clip": "d18",
+ "secs": 10.483,
+ "ms": 5001,
+ "usd": null,
+ "text": "The pyedantic validation error comes from FastAPI, not from LangChain. Yusuf already wrote a fix. It just needs a test in pytest."
+}

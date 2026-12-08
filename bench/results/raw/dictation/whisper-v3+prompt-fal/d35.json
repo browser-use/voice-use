@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3+prompt-fal",
+ "clip": "d35",
+ "secs": 8.175,
+ "ms": 4539,
+ "usd": null,
+ "text": "I need three things from Leilani. The Brex receipts, the deal invoices and the ramp card limits for the Reykjavik trip."
+}

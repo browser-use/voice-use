@@ -1,0 +1,8 @@
+{
+ "model": "gpt-audio-mini",
+ "clip": "d44",
+ "secs": 8.975,
+ "ms": 7701,
+ "usd": 0.000531,
+ "text": "Hey Benoit, the cursor rules file in the monorepo is out of date. Copy the one Ingrid wrote for the Z setup."
+}

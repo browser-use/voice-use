@@ -1,0 +1,8 @@
+{
+ "model": "voxtral-mini-transcribe-3",
+ "clip": "d13",
+ "secs": 9.375,
+ "ms": 10157,
+ "usd": 0.0005249997,
+ "text": "Siddharth and Leocadia are pairing on the Kubernetes upgrade. Please don't deploy anything to the Fly.io cluster until they say so."
+}

@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3-fal",
+ "clip": "d14",
+ "secs": 10.325,
+ "ms": 2125,
+ "usd": 0.002361517548292666,
+ "text": "We should move billing from Stripe Checkout to Ramp for Vendors and ask Deal whether contractors in Guadalajara can be paid in pesos."
+}

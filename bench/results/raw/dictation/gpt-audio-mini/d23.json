@@ -1,0 +1,8 @@
+{
+ "model": "gpt-audio-mini",
+ "clip": "d23",
+ "secs": 9.325,
+ "ms": 12109,
+ "usd": 0.0005526,
+ "text": "Svetlana asked if we can ship the Tauri app before the Electron one. I said yes, as long as Gwendolyn signs off on the Sentry setup."
+}

@@ -1,0 +1,8 @@
+{
+ "model": "qwen3-asr+context",
+ "clip": "d04",
+ "secs": 10.4,
+ "ms": 1048,
+ "usd": 0.00007884,
+ "text": "Draft an email to Sebaschion at Fenix, saying we can do the pilot in Eindhoven next month if Lumo signs the data agreement."
+}

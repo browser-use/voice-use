@@ -1,0 +1,8 @@
+{
+ "model": "scribe-v3+keyterms",
+ "clip": "d49",
+ "secs": 9.8,
+ "ms": 7424,
+ "usd": 0.0006805555555555556,
+ "text": "Tell Bartholomew we'd love to test Vantablock with ClickHouse and Kafka, but the Debezium connector needs a license from Ignatius first."
+}

@@ -1,0 +1,8 @@
+{
+ "model": "scribe-v3",
+ "clip": "d55",
+ "secs": 10.2,
+ "ms": 8889,
+ "usd": 0.0005666666666666666,
+ "text": "Radisla says the Electron build is too big. Leacadia suggested Tauri, and Florentina wants to try a native SwiftUI version instead."
+}

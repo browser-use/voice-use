@@ -1,0 +1,8 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "clip": "d09",
+ "secs": 8.683,
+ "ms": 2602,
+ "usd": 0.0003372,
+ "text": "Gosi wants to switch our docs from Docusaurus to Mintlify. I think that's fine, but let's keep the Algolia search working."
+}

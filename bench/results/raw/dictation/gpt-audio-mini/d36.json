@@ -1,0 +1,8 @@
+{
+ "model": "gpt-audio-mini",
+ "clip": "d36",
+ "secs": 7.661,
+ "ms": 8650,
+ "usd": 0.0005184,
+ "text": "Mention in the changelog that Ghostty and Raycast are supported and thank Eamon and Marisol for the Svelte rewrite."
+}

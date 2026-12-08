@@ -1,0 +1,8 @@
+{
+ "model": "nemotron-3.5-transcribe+context",
+ "clip": "d09",
+ "secs": 8.683,
+ "ms": 10343,
+ "usd": 0.0001463634,
+ "text": "Ngozi wants to switch our docs from Docusaurus to Mintlify. I think that's fine, but let's keep the Algolia search working."
+}

@@ -1,0 +1,8 @@
+{
+ "model": "scribe-v3",
+ "clip": "d11",
+ "secs": 9.925,
+ "ms": 7353,
+ "usd": 0.0005513888888888889,
+ "text": "Note to self: rewrite the onboarding in SwiftUI, test it on TestFlight, and ask Ilse to record a demo with Ghosty and Zed side by side."
+}

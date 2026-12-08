@@ -1,0 +1,8 @@
+{
+ "model": "gemini-3.6-flash",
+ "clip": "d05",
+ "secs": 8.1,
+ "ms": 1296,
+ "usd": 0.00072,
+ "text": "Ask Zyrolling whether Kaizenly still uses Turso, or if they moved everything to Neon after the outage in March."
+}

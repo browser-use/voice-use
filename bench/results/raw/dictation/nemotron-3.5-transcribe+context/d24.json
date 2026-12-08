@@ -1,0 +1,8 @@
+{
+ "model": "nemotron-3.5-transcribe+context",
+ "clip": "d24",
+ "secs": 7.325,
+ "ms": 7806,
+ "usd": 0.0001236002472,
+ "text": "Tell Peter Jan that the Anthropic and Mistral keys are in the vault and that Perplexity is only for the research agent."
+}

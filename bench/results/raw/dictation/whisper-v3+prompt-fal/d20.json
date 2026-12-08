@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3+prompt-fal",
+ "clip": "d20",
+ "secs": 11.05,
+ "ms": 3047,
+ "usd": null,
+ "text": "Ask Lorcan if the Postgas replica in Frankfurt is still lagging. If it is, Siobhan wants to fail over to the Hetzner box in Helsinki."
+}

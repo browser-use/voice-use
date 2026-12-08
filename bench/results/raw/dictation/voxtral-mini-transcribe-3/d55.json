@@ -1,0 +1,8 @@
+{
+ "model": "voxtral-mini-transcribe-3",
+ "clip": "d55",
+ "secs": 10.2,
+ "ms": 2376,
+ "usd": 0.000583333,
+ "text": "Radoslaw says the Electron build is too big. Leocadia suggested Tauri, and Florentyna wants to try a native SwiftUI version instead."
+}

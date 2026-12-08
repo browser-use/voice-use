@@ -1,0 +1,8 @@
+{
+ "model": "voxtral-small",
+ "clip": "d32",
+ "secs": 10.05,
+ "ms": 9051,
+ "usd": 0.0010325,
+ "text": "Let's name the new service Quillbyte Relay. Ashwin will own it, Brigitte handles the Tailscale ACLs, and Osvaldo writes the runbook."
+}

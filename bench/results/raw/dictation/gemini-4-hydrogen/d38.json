@@ -1,0 +1,8 @@
+{
+ "model": "gemini-4-hydrogen",
+ "clip": "d38",
+ "secs": 9.375,
+ "ms": 8887,
+ "usd": 0.002535,
+ "text": "Hi Tadhg, the LlamaIndex demo crashed because the Pinecone index was deleted. Can you rebuild it from the Weaviate backup?"
+}

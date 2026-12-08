@@ -1,0 +1,8 @@
+{
+ "model": "scribe-v3",
+ "clip": "d20",
+ "secs": 11.05,
+ "ms": 8277,
+ "usd": 0.000613888888888889,
+ "text": "Ask Lorcan if the PostGIS replica in Frankfurt is still lagging. If it is, Siobhan wants to fail over to the Hetzner box in Helsinki."
+}

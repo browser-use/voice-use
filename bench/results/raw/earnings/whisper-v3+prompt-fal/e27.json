@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3+prompt-fal",
+ "clip": "e27",
+ "secs": 15,
+ "ms": 5824,
+ "usd": null,
+ "text": "I would like to turn the conference over to Mr. Carlo Rosa, CEO of DiaSorin. Please go ahead, sir. Thank you, operator, and good morning or good afternoon to all the participants, to the"
+}

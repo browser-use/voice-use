@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3+prompt-fal",
+ "clip": "d33",
+ "secs": 9.194,
+ "ms": 3303,
+ "usd": null,
+ "text": "Tell Femi the Xcode build fails on the M4 because of the Sparkle framework. Jolanta fixed the same thing in the old Tari project."
+}

@@ -1,0 +1,8 @@
+{
+ "model": "qwen3-asr+context",
+ "clip": "e20",
+ "secs": 15,
+ "ms": 11160,
+ "usd": 0.0001134,
+ "text": "I want to turn the presentation to José Alberto Acosta. José, thank you, Juan Carlos. Now, turning to slide nine, I want to walk you through the evolution of the relief program."
+}

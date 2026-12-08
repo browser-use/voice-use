@@ -1,0 +1,8 @@
+{
+ "model": "qwen3-asr+context",
+ "clip": "d02",
+ "secs": 10.675,
+ "ms": 551,
+ "usd": 0.00008073,
+ "text": "Reminder for tomorrow: Call Wadzaj about the Hetzner invoice, then review Priyanka Ragunathan's pull request on the Superbase migration."
+}

@@ -1,0 +1,8 @@
+{
+ "model": "gemini-4-hydrogen",
+ "clip": "d41",
+ "secs": 9.3,
+ "ms": 8714,
+ "usd": 0.002247,
+ "text": "Tell Chiara that Brightwave wants an on-prem install in Zurich, and ask if Kubernetes plus Tailscale is enough for their security team."
+}

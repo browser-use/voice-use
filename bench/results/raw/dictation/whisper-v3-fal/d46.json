@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3-fal",
+ "clip": "d46",
+ "secs": 9.675,
+ "ms": 4342,
+ "usd": 0.00482463592531414,
+ "text": "Please thank Adiz for the Figma prototype. Mikkel will turn it into SwiftUI and will put a test flight billed out by Monday."
+}

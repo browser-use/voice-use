@@ -1,0 +1,8 @@
+{
+ "model": "nemotron-omni",
+ "clip": "d55",
+ "secs": 10.2,
+ "ms": 5079,
+ "usd": null,
+ "text": "Radoslaw says the Electron build is too big, Leocadia suggested Tauri, and Florentyna wants to try a native SwiftUI version instead."
+}

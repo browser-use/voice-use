@@ -1,0 +1,8 @@
+{
+ "model": "nemotron-3.5-transcribe+context",
+ "clip": "d55",
+ "secs": 10.2,
+ "ms": 2347,
+ "usd": 0.0001715571,
+ "text": "Radoslaw says the electron build is too big. Leocadia suggested Tori, and Florentyna wants to try a native SwiftUI version instead."
+}

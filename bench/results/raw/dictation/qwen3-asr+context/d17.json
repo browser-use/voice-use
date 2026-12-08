@@ -1,0 +1,8 @@
+{
+ "model": "qwen3-asr+context",
+ "clip": "d17",
+ "secs": 8.35,
+ "ms": 12425,
+ "usd": 0.00006345,
+ "text": "Remind me to send Ekaterina the Figma file for the Quilbyte landing page, and to ask Zareena about the framer pricing."
+}

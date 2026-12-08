@@ -1,0 +1,8 @@
+{
+ "model": "qwen3-asr+context",
+ "clip": "e13",
+ "secs": 15,
+ "ms": 17319,
+ "usd": 0.0001134,
+ "text": "Good morning, ladies and gentlemen. Welcome to Gulp's third quarter 2021 results presentation. I will now pass the floor to Mr. Artello Ruvo."
+}

@@ -1,0 +1,8 @@
+{
+ "model": "qwen3-asr+context",
+ "clip": "d35",
+ "secs": 8.175,
+ "ms": 6720,
+ "usd": 0.0000621,
+ "text": "I need three things from Lailani: the Brex receipts, the deal invoices, and the ramp card limits for the Reykjavik trip."
+}

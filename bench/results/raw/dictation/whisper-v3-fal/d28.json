@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3-fal",
+ "clip": "d28",
+ "secs": 9.425,
+ "ms": 3152,
+ "usd": 0.003502410304203384,
+ "text": "Please add Imogen Featherstonhaw to the Slack channel for Phenix and give Bao Nguyen viewer access to the Grafana dashboard."
+}

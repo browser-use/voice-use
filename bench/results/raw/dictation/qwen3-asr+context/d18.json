@@ -1,0 +1,8 @@
+{
+ "model": "qwen3-asr+context",
+ "clip": "d18",
+ "secs": 10.483,
+ "ms": 13971,
+ "usd": 0.00007938,
+ "text": "The pydantic validation error comes from FastAPI, not from LangChain. Yusuf already wrote a fix. It just needs a test and Pytest."
+}

@@ -1,0 +1,8 @@
+{
+ "model": "qwen3-asr+context",
+ "clip": "d49",
+ "secs": 9.8,
+ "ms": 6020,
+ "usd": 0.00007425,
+ "text": "Tell Bartholomew we'd love to test VantaBlock with ClickHouse and Kafka, but the Databasesium connector needs a license from Ignatius first."
+}

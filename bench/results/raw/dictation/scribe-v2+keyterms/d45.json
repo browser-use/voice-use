@@ -1,0 +1,8 @@
+{
+ "model": "scribe-v2+keyterms",
+ "clip": "d45",
+ "secs": 9.844,
+ "ms": 6553,
+ "usd": 0.0006836111111111111,
+ "text": "Pinged Oisin about the Hetzner outage in Helsinki. Replicate and Modal were fine, but the Turso edge replicas were down for 10 minutes."
+}

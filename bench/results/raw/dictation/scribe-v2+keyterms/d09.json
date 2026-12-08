@@ -1,0 +1,8 @@
+{
+ "model": "scribe-v2+keyterms",
+ "clip": "d09",
+ "secs": 8.683,
+ "ms": 8619,
+ "usd": 0.0006029861111111111,
+ "text": "Ngozi wants to switch our docs from Docusaurus to Mintlify. I think that's fine, but let's keep the Algolia search working"
+}

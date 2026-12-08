@@ -1,0 +1,8 @@
+{
+ "model": "scribe-v2",
+ "clip": "d58",
+ "secs": 10.3,
+ "ms": 5927,
+ "usd": 0.0005722222222222222,
+ "text": "Ask Xiaoling and Yusuf to benchmark Hono versus FastAPI on Bun and to post the numbers in the Slack channel by tonight."
+}

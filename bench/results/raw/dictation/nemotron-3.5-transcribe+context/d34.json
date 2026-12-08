@@ -1,0 +1,8 @@
+{
+ "model": "nemotron-3.5-transcribe+context",
+ "clip": "d34",
+ "secs": 10.425,
+ "ms": 10458,
+ "usd": 0.0001752003504,
+ "text": "Reply to Dmitri, thanks. We will evaluate Vantablock and Zentrix next quarter. For now, we're staying on Supabase and Upstash."
+}

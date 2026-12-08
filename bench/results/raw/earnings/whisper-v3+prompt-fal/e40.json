@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3+prompt-fal",
+ "clip": "e40",
+ "secs": 15,
+ "ms": 4531,
+ "usd": null,
+ "text": "and the next question comes from the line of Francisco Rues from Exen. Please go ahead. I have two questions. The first one is"
+}

@@ -1,0 +1,8 @@
+{
+ "model": "qwen3-asr+context",
+ "clip": "e45",
+ "secs": 15,
+ "ms": 3308,
+ "usd": 0.0001134,
+ "text": "This will be in listen-only mode. Now I would like to turn the call over to Ms. Natalia Nierenberg, Investor Relations. Please go ahead. Good morning, everyone, and thanks for joining us today for the discussion of our third quarter 2021 results."
+}

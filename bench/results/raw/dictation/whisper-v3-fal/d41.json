@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3-fal",
+ "clip": "d41",
+ "secs": 9.3,
+ "ms": 4229,
+ "usd": 0.004699048490095103,
+ "text": "Tell Chiara that BrightWave wants an on-prem install in Zurich, and ask if Kubernetes plus Tailscale is enough for their security team."
+}

@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3-fal",
+ "clip": "d04",
+ "secs": 10.4,
+ "ms": 615,
+ "usd": 0.0006835012583165319,
+ "text": "draft an email to Sebastian at Phoenix saying we can do the pilot in Eindhoven next month if Lumora signs the data agreement."
+}

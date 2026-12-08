@@ -1,0 +1,8 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "clip": "d45",
+ "secs": 9.844,
+ "ms": 2590,
+ "usd": 0.0003484,
+ "text": "Pinged Oisin about the Hetzner outage in Helsinki. Replicate and Modal were fine, but the Turso Edge replicas were down for 10 minutes."
+}

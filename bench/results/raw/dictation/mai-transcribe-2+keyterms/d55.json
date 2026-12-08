@@ -1,0 +1,8 @@
+{
+ "model": "mai-transcribe-2+keyterms",
+ "clip": "d55",
+ "secs": 10.2,
+ "ms": 4064,
+ "usd": 0.00030555555555555555,
+ "text": "Radoslaw says the Electron build is too big. Leocadia suggested Tauri, and Florentyna wants to try a native SwiftUI version instead."
+}

@@ -1,0 +1,8 @@
+{
+ "model": "qwen-omni",
+ "clip": "d45",
+ "secs": 9.844,
+ "ms": 6633,
+ "usd": 0.00021992,
+ "text": "Ping'd Oisin about the Hetzner outage in Helsinki. Replicate and Modal were fine, but the Turso edge replicas were down for ten minutes."
+}

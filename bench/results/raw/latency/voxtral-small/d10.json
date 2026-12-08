@@ -1,0 +1,8 @@
+{
+ "model": "voxtral-small",
+ "clip": "d10",
+ "secs": 10,
+ "ms": 651,
+ "usd": 0.00101848,
+ "text": "Can someone check why the modal job keeps timing out? Replicate was faster last week, and Hugging Face inference is cheaper now."
+}

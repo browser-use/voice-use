@@ -1,0 +1,8 @@
+{
+ "model": "mai-transcribe-2+keyterms",
+ "clip": "d02",
+ "secs": 10.675,
+ "ms": 396,
+ "usd": 0.00030555555555555555,
+ "text": "Reminder for tomorrow: call Wojciech about the Hetzner invoice, then review Priyanka Raghunathan's pull request on the Supabase migration."
+}

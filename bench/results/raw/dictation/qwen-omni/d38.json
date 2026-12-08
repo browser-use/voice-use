@@ -1,0 +1,8 @@
+{
+ "model": "qwen-omni",
+ "clip": "d38",
+ "secs": 9.375,
+ "ms": 9243,
+ "usd": 0.0001936,
+ "text": "Hi Tadhg, the LlamaIndex demo crashed because the Pinecone index was deleted. Can you rebuild it from the Weaviate backup?"
+}

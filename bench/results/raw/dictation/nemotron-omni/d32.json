@@ -1,0 +1,8 @@
+{
+ "model": "nemotron-omni",
+ "clip": "d32",
+ "secs": 10.05,
+ "ms": 5456,
+ "usd": null,
+ "text": "Let's name the new service Quillbyte Relay. Ashwin will own it, Brigitte handles the Tailscale ACLs, and Osvaldo writes the runbook."
+}

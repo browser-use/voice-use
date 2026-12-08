@@ -1,0 +1,8 @@
+{
+ "model": "qwen3-asr+context",
+ "clip": "e43",
+ "secs": 15,
+ "ms": 4558,
+ "usd": 0.0001134,
+ "text": "For development, Mr. Pavel Gerus, vice president for foreign assets, and Mr. Andre Kenschbach, vice president for finance."
+}

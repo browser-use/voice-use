@@ -1,0 +1,8 @@
+{
+ "model": "scribe-v3+keyterms",
+ "clip": "d40",
+ "secs": 11.225,
+ "ms": 7035,
+ "usd": 0.0007795138888888888,
+ "text": "Quick update. The Mintlify docs are live, the Algolia index is rebuilt, and Gwendolyn fixed the Vercel redirect for the old Docusaurus links."
+}

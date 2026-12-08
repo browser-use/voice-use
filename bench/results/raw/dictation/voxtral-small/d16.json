@@ -1,0 +1,8 @@
+{
+ "model": "voxtral-small",
+ "clip": "d16",
+ "secs": 10.375,
+ "ms": 11391,
+ "usd": 0.0010313,
+ "text": "Message for Benedikt: Niamh wants the Terraform module open sourced, but Kwabena thinks we should wait until the Pulumi port is done."
+}

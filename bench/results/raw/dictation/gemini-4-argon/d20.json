@@ -1,0 +1,8 @@
+{
+ "model": "gemini-4-argon",
+ "clip": "d20",
+ "secs": 11.05,
+ "ms": 3291,
+ "usd": 0.004464,
+ "text": "Ask Lorcan if the Postgres replica in Frankfurt is still lagging. If it is, Siobhan wants to fail over to the Hetzner box in Helsinki."
+}

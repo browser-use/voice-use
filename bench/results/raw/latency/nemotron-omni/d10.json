@@ -1,0 +1,8 @@
+{
+ "model": "nemotron-omni",
+ "clip": "d10",
+ "secs": 10,
+ "ms": 747,
+ "usd": null,
+ "text": "Can someone check why the Modal job keeps timing out? Replicate was faster last week, and Hugging Face inference is cheaper now."
+}

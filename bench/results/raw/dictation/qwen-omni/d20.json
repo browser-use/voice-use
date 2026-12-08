@@ -1,0 +1,8 @@
+{
+ "model": "qwen-omni",
+ "clip": "d20",
+ "secs": 11.05,
+ "ms": 14916,
+ "usd": 0.00024552,
+ "text": "Ask Lorcan if the Postgres replica in Frankfurt is still lagging. If it is, Siobhan wants to fail over to the Hetzner box in Helsinki."
+}

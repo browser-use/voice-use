@@ -1,0 +1,8 @@
+{
+ "model": "qwen3-asr+context",
+ "clip": "d20",
+ "secs": 11.05,
+ "ms": 9508,
+ "usd": 0.00008343,
+ "text": "Ask Lawkan if the Postgårs replica in Frankfurt is still lagging. If it is, Shvorn wants to fail over to the Hetsna box in Helsinki."
+}

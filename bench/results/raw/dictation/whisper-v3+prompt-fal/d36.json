@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3+prompt-fal",
+ "clip": "d36",
+ "secs": 7.661,
+ "ms": 4540,
+ "usd": null,
+ "text": "Mention in the changelog that Ghostie and Raycast are supported, and thank Eamon and Marisol for the svelte rewrite."
+}

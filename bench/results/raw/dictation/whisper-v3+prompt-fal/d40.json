@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3+prompt-fal",
+ "clip": "d40",
+ "secs": 11.225,
+ "ms": 3833,
+ "usd": null,
+ "text": "Quick update, the Mintlify docs are live, the Algolia index is rebuilt, and Gwendolyn fixed the Versal redirect for the old DocuSaurus links."
+}

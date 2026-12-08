@@ -1,0 +1,8 @@
+{
+ "model": "qwen3-asr+context",
+ "clip": "d41",
+ "secs": 9.3,
+ "ms": 6663,
+ "usd": 0.00007047,
+ "text": "Tell Chiara that Brightwave wants an on-prem install in Zurich, and ask if Kubernetes + Tailscale is enough for their security team."
+}

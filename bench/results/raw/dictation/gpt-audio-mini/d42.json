@@ -1,0 +1,8 @@
+{
+ "model": "gpt-audio-mini",
+ "clip": "d42",
+ "secs": 8.044,
+ "ms": 7537,
+ "usd": 0.0005232,
+ "text": "Can you ask Wiremu to check the Sentry alerts? Something in the Hono router is throwing since Rasmus upgraded Drizzle."
+}

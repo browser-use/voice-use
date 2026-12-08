@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3+prompt-fal",
+ "clip": "e01",
+ "secs": 15,
+ "ms": 8846,
+ "usd": null,
+ "text": "Our passengers recognize us with several awards, such as the Best Airline in South America by Skytrax World Airline Awards and the Best Global Airline of South America, according to the Apex Passenger Choice Awards."
+}

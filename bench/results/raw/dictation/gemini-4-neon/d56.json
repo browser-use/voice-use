@@ -1,0 +1,8 @@
+{
+ "model": "gemini-4-neon",
+ "clip": "d56",
+ "secs": 10.025,
+ "ms": 6806,
+ "usd": 0.006264,
+ "text": "Draft a reply to Hamish: Yes, Fennix can join the Datadog pilot, but only after Siddharth finishes the Grafana migration."
+}

@@ -1,0 +1,8 @@
+{
+ "model": "scribe-v2",
+ "clip": "d49",
+ "secs": 9.8,
+ "ms": 6048,
+ "usd": 0.0005444444444444445,
+ "text": "Tell Bartholomew we'd love to test Vantablack with ClickHouse and Kafka, but the Debezium connector needs a license from Ignatius first"
+}

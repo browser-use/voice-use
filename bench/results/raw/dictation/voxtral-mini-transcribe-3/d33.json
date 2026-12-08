@@ -1,0 +1,8 @@
+{
+ "model": "voxtral-mini-transcribe-3",
+ "clip": "d33",
+ "secs": 9.194,
+ "ms": 6946,
+ "usd": 0.0005249997,
+ "text": "Tell Femi the Xcode build fails on the M4 because of the Sparkle framework. Jolanta fixed the same thing in the old Tauri project."
+}

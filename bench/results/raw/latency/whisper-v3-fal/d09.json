@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3-fal",
+ "clip": "d09",
+ "secs": 8.683,
+ "ms": 785,
+ "usd": 0.0008726060105171679,
+ "text": "Ngozi wants to switch our docks from Dockasaurus to Mintlify. I think that's fine, but let's keep the Algolia search working."
+}

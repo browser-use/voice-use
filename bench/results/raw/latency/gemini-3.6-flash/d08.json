@@ -1,0 +1,8 @@
+{
+ "model": "gemini-3.6-flash",
+ "clip": "d08",
+ "secs": 10.9,
+ "ms": 1176,
+ "usd": 0.00078675,
+ "text": "The Datadog monitor fired again because the Upstash Redis instance hit its connection limit. Ping Radoslaw and open a ticket in Linear."
+}

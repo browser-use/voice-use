@@ -1,0 +1,8 @@
+{
+ "model": "qwen3-asr+context",
+ "clip": "d01",
+ "secs": 10.35,
+ "ms": 10800,
+ "usd": 0.0000783,
+ "text": "Hey Niam, can you move the Tinnybird pipe to Clickhouse Cloud before Thursday? Allawayson said the Posthog export is double counting signups again."
+}

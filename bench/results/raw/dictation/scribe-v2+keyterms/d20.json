@@ -1,0 +1,8 @@
+{
+ "model": "scribe-v2+keyterms",
+ "clip": "d20",
+ "secs": 11.05,
+ "ms": 10297,
+ "usd": 0.0007673611111111111,
+ "text": "Ask Lorcan if the Postgre replica in Frankfurt is still lagging. If it is, Siobhan wants to fail over to the Hetzner box in Helsinki."
+}

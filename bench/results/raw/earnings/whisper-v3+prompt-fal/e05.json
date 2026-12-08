@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3+prompt-fal",
+ "clip": "e05",
+ "secs": 15,
+ "ms": 7889,
+ "usd": null,
+ "text": "Star 1 on your telephone. Please be advised that today's conference is being recorded. If you require any further assistance, please press star 0. I would now like to hand the conference over to your first speaker today, Mr. Andy Setiawan."
+}

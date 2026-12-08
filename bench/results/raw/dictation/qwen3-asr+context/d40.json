@@ -1,0 +1,8 @@
+{
+ "model": "qwen3-asr+context",
+ "clip": "d40",
+ "secs": 11.225,
+ "ms": 7400,
+ "usd": 0.00008505,
+ "text": "Quick update: the Mintlify docs are live, the Algolia index is rebuilt, and Gwendolyn fixed the Versal redirect for the old DocuSaurus links."
+}

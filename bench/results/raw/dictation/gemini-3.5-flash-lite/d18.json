@@ -1,0 +1,8 @@
+{
+ "model": "gemini-3.5-flash-lite",
+ "clip": "d18",
+ "secs": 10.483,
+ "ms": 1894,
+ "usd": 0.0003432,
+ "text": "The Pydantic validation error comes from Fast API, not from LangChain. Yusuf already wrote a fix. It just needs a test in pytest."
+}

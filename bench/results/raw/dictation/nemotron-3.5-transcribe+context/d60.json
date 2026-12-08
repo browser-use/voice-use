@@ -1,0 +1,8 @@
+{
+ "model": "nemotron-3.5-transcribe+context",
+ "clip": "d60",
+ "secs": 7.627,
+ "ms": 1839,
+ "usd": 0.000129000258,
+ "text": "Last thing, tell Imogen that Zentrix wants the Pinecone numbers, and tell Kenji the Weaviate cluster can be shut down."
+}

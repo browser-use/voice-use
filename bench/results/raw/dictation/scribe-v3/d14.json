@@ -1,0 +1,8 @@
+{
+ "model": "scribe-v3",
+ "clip": "d14",
+ "secs": 10.325,
+ "ms": 7582,
+ "usd": 0.0005736111111111111,
+ "text": "We should move billing from Stripe Checkout to Ramp for vendors and ask Deal whether contractors in Guadalajara can be paid in pesos."
+}

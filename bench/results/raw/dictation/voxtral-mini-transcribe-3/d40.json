@@ -1,0 +1,8 @@
+{
+ "model": "voxtral-mini-transcribe-3",
+ "clip": "d40",
+ "secs": 11.225,
+ "ms": 9744,
+ "usd": 0.0006416663,
+ "text": "Quick update: the Mintlify docs are live, the Algolia index is rebuilt, and Gwendolyn fixed the Vercel redirect for the old Docusaurus links."
+}

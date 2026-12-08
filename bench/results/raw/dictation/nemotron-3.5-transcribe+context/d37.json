@@ -1,0 +1,8 @@
+{
+ "model": "nemotron-3.5-transcribe+context",
+ "clip": "d37",
+ "secs": 8.75,
+ "ms": 6313,
+ "usd": 0.0001475631,
+ "text": "Ask Niamh to compare Whisper, Deepgram, and AssemblyAI on the Guadalajara recordings, and put the results in Notion."
+}

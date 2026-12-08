@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3+prompt-fal",
+ "clip": "d32",
+ "secs": 10.05,
+ "ms": 8697,
+ "usd": null,
+ "text": "Let's name the new service Quillbyte Relay. Ashwin will own it, Brigitte handles the tailscale ACLs, and Osvaldo writes the runbook."
+}

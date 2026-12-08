@@ -1,0 +1,8 @@
+{
+ "model": "qwen3-asr+context",
+ "clip": "d24",
+ "secs": 7.325,
+ "ms": 11434,
+ "usd": 0.00005562,
+ "text": "Tell Peter Jan that the anthropic and Mistral keys are in the vault, and that perplexity is only for the research agent."
+}

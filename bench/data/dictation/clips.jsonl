@@ -1,0 +1,60 @@
+{"id":"d01","text":"Hey Niamh, can you move the Tinybird pipe to ClickHouse Cloud before Thursday? Oluwaseun said the PostHog export is double counting signups again."}
+{"id":"d02","text":"Reminder for tomorrow: call Wojciech about the Hetzner invoice, then review Priyanka Raghunathan's pull request on the Supabase migration."}
+{"id":"d03","text":"Quick note for the standup. Kateryna fixed the Playwright flake, Joaquin is still blocked on the Vercel preview, and Thandiwe needs access to Grafana."}
+{"id":"d04","text":"Draft an email to Sebastiaan at Fennix saying we can do the pilot in Eindhoven next month if Lumora signs the data agreement."}
+{"id":"d05","text":"Ask Xiaoling whether Kaizenly still uses Turso or if they moved everything to Neon after the outage in March."}
+{"id":"d06","text":"Tell Mateus the Raycast extension is ready for review, and that Anneliese wants a Loom walkthrough before we ship it on Friday."}
+{"id":"d07","text":"Book a flight to Ljubljana for the Orbitalis offsite, and ask Saoirse if Dagny is joining from Reykjavik or flying in from Zurich."}
+{"id":"d08","text":"The Datadog monitor fired again because the Upstash Redis instance hit its connection limit. Ping Radoslaw and open a ticket in Linear."}
+{"id":"d09","text":"Ngozi wants to switch our docs from Docusaurus to Mintlify. I think that's fine, but let's keep the Algolia search working."}
+{"id":"d10","text":"Can someone check why the Modal job keeps timing out? Replicate was faster last week, and Hugging Face inference is cheaper now."}
+{"id":"d11","text":"Note to self: rewrite the onboarding in SwiftUI, test it on TestFlight, and ask Ilse to record a demo with Ghostty and Zed side by side."}
+{"id":"d12","text":"Hi Rhiannon, thanks for the intro to Vantablock. Could we set up a call with their CTO, Bartholomew Achterberg, sometime next week?"}
+{"id":"d13","text":"Siddharth and Leocadia are pairing on the Kubernetes upgrade. Please don't deploy anything to the Fly.io cluster until they say so."}
+{"id":"d14","text":"We should move billing from Stripe Checkout to Ramp for vendors, and ask Deel whether contractors in Guadalajara can be paid in pesos."}
+{"id":"d15","text":"Tell Aoife the Clerk webhook is failing because Resend rejected the domain. She should add the DKIM record in Cloudflare."}
+{"id":"d16","text":"Message for Benedikt: Nimbleport wants the Terraform module open sourced, but Kwabena thinks we should wait until the Pulumi port is done."}
+{"id":"d17","text":"Remind me to send Ekaterina the Figma file for the Quillbyte landing page, and to ask Zarina about the Framer pricing."}
+{"id":"d18","text":"The Pydantic validation error comes from FastAPI, not from LangChain. Yusuf already wrote a fix, it just needs a test in pytest."}
+{"id":"d19","text":"Lunch with Ines and Florentyna at noon, then the investor call with Zentrix Capital. Move the Notion review with Hamish to four."}
+{"id":"d20","text":"Ask Lorcan if the Postgres replica in Frankfurt is still lagging. If it is, Siobhan wants to fail over to the Hetzner box in Helsinki."}
+{"id":"d21","text":"Dear Ms. Okonkwo, thank you for your interest in Brightwave. Our founder, Ruairi Delahunty, will follow up with the contract this week."}
+{"id":"d22","text":"Bun is about twice as fast as pnpm on our monorepo, but Deno still breaks the Vite plugin. Ask Kenji to write that up."}
+{"id":"d23","text":"Svetlana asked if we can ship the Tauri app before the Electron one. I said yes, as long as Gwendolyn signs off on the Sentry setup."}
+{"id":"d24","text":"Tell Pieter-Jan that the Anthropic and Mistral keys are in the vault, and that Perplexity is only for the research agent."}
+{"id":"d25","text":"Follow up with Chidinma about the Airtable export, and ask Lars whether Retool can read directly from the ClickHouse cluster."}
+{"id":"d26","text":"Can you ask Thiago to rerun the eval with Kafka turned off? Annika thinks the latency spike is coming from the Debezium connector."}
+{"id":"d27","text":"I'm stuck in traffic, tell Agnieszka and Rafferty to start the Orbitalis demo without me. The Fathom notes are in the shared folder."}
+{"id":"d28","text":"Please add Imogen Featherstonhaugh to the Slack channel for Fennix, and give Bao Nguyen viewer access to the Grafana dashboard."}
+{"id":"d29","text":"The Puppeteer scraper got blocked by Cloudflare again. Ask Hyunwoo if the Browserbase trial is still active, otherwise use Steel."}
+{"id":"d30","text":"Text Margarethe that I'll be in Wroclaw on Tuesday and Hyderabad the week after, so the Lumora workshop has to move to Zoom."}
+{"id":"d31","text":"Hey Cormac, Gusto rejected the payroll file for Eindhoven. Rippling might be easier, can you ask Valentina what she used at Kaizenly?"}
+{"id":"d32","text":"Let's name the new service Quillbyte Relay. Ashwin will own it, Brigitte handles the Tailscale ACLs, and Osvaldo writes the runbook."}
+{"id":"d33","text":"Tell Femi the Xcode build fails on the M4 because of the Sparkle framework. Jolanta fixed the same thing in the old Tauri project."}
+{"id":"d34","text":"Reply to Dmitri: thanks, we will evaluate Vantablock and Zentrix next quarter. For now we're staying on Supabase and Upstash."}
+{"id":"d35","text":"I need three things from Leilani: the Brex receipts, the Deel invoices, and the Ramp card limits for the Reykjavik trip."}
+{"id":"d36","text":"Mention in the changelog that Ghostty and Raycast are supported, and thank Eamon and Marisol for the Svelte rewrite."}
+{"id":"d37","text":"Ask Nkechi to compare Whisper, Deepgram and AssemblyAI on the Guadalajara recordings, and put the results in Notion."}
+{"id":"d38","text":"Hi Tadhg, the LlamaIndex demo crashed because the Pinecone index was deleted. Can you rebuild it from the Weaviate backup?"}
+{"id":"d39","text":"Schedule a review with Maximilian, Ayodele and Solveig on Wednesday to decide between Render and Fly.io for the Nimbleport API."}
+{"id":"d40","text":"Quick update, the Mintlify docs are live, the Algolia index is rebuilt, and Gwendolyn fixed the Vercel redirect for the old Docusaurus links."}
+{"id":"d41","text":"Tell Chiara that Brightwave wants an on-prem install in Zurich, and ask if Kubernetes plus Tailscale is enough for their security team."}
+{"id":"d42","text":"Can you ask Wiremu to check the Sentry alerts? Something in the Hono router is throwing since Rasmus upgraded Drizzle."}
+{"id":"d43","text":"Note: Fennix pays annually, Lumora monthly, and Orbitalis wants net sixty. Send the summary to Ottilie and Sakura before the board call."}
+{"id":"d44","text":"Hey Benoit, the Cursor rules file in the monorepo is out of date. Copy the one Ingrid wrote for the Zed setup."}
+{"id":"d45","text":"Pinged Oisin about the Hetzner outage in Helsinki. Replicate and Modal were fine, but the Turso edge replicas were down for ten minutes."}
+{"id":"d46","text":"Please thank Adaeze for the Figma prototype. Mikkel will turn it into SwiftUI, and we'll put a TestFlight build out by Monday."}
+{"id":"d47","text":"Ask Ulrike whether Kaizenly's data can stay in Frankfurt. If not, we need a Neon branch in Ljubljana, which Saoirse says is not available."}
+{"id":"d48","text":"Reminder: Grzegorz and Paloma are presenting the Zentrix case study, then Tobiah demos the Raycast extension."}
+{"id":"d49","text":"Tell Bartholomew we'd love to test Vantablock with ClickHouse and Kafka, but the Debezium connector needs a license from Ignatius first."}
+{"id":"d50","text":"Remind me to wish Precious and Henrike happy birthday, and to order the Brightwave hoodies through Printful before Friday."}
+{"id":"d51","text":"Hey team, Quillbyte just signed. Kwabena owns the rollout, Thandiwe runs onboarding, and Niamh is the point of contact in Eindhoven."}
+{"id":"d52","text":"The Playwright tests pass locally but fail on Blacksmith runners. Ask Joaquin if it's the Chromium version or the pnpm cache."}
+{"id":"d53","text":"Write to Ms. Achterberg that Orbitalis will send the signed DPA by Thursday, and that Ruairi will handle the Hyderabad office."}
+{"id":"d54","text":"Can we get Pieter-Jan and Ekaterina on a call about the PostHog feature flags? Nimbleport is seeing the old onboarding again."}
+{"id":"d55","text":"Radoslaw says the Electron build is too big. Leocadia suggested Tauri, and Florentyna wants to try a native SwiftUI version instead."}
+{"id":"d56","text":"Draft a reply to Hamish: yes, Fennix can join the Datadog pilot, but only after Siddharth finishes the Grafana migration."}
+{"id":"d57","text":"Order a cab to the airport at six, flight to Wroclaw via Frankfurt. Let Agnieszka know I'll land around noon."}
+{"id":"d58","text":"Ask Xiaoling and Yusuf to benchmark Hono versus FastAPI on Bun, and to post the numbers in the Slack channel by tonight."}
+{"id":"d59","text":"Hi Solveig, Lumora's Airtable base has the wrong Stripe IDs. Could you and Osvaldo fix them before Valentina runs the export?"}
+{"id":"d60","text":"Last thing, tell Imogen that Zentrix wants the Pinecone numbers, and tell Kenji the Weaviate cluster can be shut down."}

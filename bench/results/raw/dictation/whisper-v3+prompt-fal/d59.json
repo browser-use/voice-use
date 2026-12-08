@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3+prompt-fal",
+ "clip": "d59",
+ "secs": 9.425,
+ "ms": 4637,
+ "usd": null,
+ "text": "Hisolveig, Lumora's Airtable Base has the wrong stripe IDs. Could you and Osvaldo fix them before Valentina runs the export?"
+}

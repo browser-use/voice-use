@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3+prompt-fal",
+ "clip": "d48",
+ "secs": 8.811,
+ "ms": 3070,
+ "usd": null,
+ "text": "Reminder. Grzegorz and Paloma are presenting the Zentrix case study, then Tobiah demos the Raycast extension."
+}

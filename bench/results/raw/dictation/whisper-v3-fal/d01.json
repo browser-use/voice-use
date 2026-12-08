@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3-fal",
+ "clip": "d01",
+ "secs": 10.35,
+ "ms": 7980,
+ "usd": 0.008866405353359376,
+ "text": "Hey, Nayim, can you move the Tinibird pipe to ClickHouse Cloud before Thursday? Alawason said the post-hog export is double-counting signups again."
+}

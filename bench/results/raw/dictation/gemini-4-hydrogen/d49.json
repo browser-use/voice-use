@@ -1,0 +1,8 @@
+{
+ "model": "gemini-4-hydrogen",
+ "clip": "d49",
+ "secs": 9.8,
+ "ms": 3073,
+ "usd": 0.0024975,
+ "text": "Tell Bartholomew we'd love to test Vantablock with ClickHouse and Kafka, but the Debezium connector needs a license from Ignatius first."
+}

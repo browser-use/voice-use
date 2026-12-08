@@ -1,0 +1,8 @@
+{
+ "model": "nemotron-omni",
+ "clip": "d45",
+ "secs": 9.844,
+ "ms": 3600,
+ "usd": null,
+ "text": "Pinged Oisin about the Hetzner outage in Helsinki. Replicate and Modal were fine, but the Turso edge replicas were down for ten minutes."
+}

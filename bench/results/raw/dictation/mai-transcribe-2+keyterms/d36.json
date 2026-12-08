@@ -1,0 +1,8 @@
+{
+ "model": "mai-transcribe-2+keyterms",
+ "clip": "d36",
+ "secs": 7.661,
+ "ms": 6450,
+ "usd": 0.00022222222222222223,
+ "text": "Mention in the changelog that Ghosty and Raycast are supported, and thank Eamon and Marisol for the Svelte rewrite."
+}

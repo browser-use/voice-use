@@ -1,0 +1,8 @@
+{
+ "model": "qwen3-asr+context",
+ "clip": "d36",
+ "secs": 7.661,
+ "ms": 9048,
+ "usd": 0.00005832,
+ "text": "Mention in the changelog that Ghosty and Raycast are supported, and thank Amon and Marisol for the Svelte rewrite."
+}

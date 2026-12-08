@@ -1,0 +1,8 @@
+{
+ "model": "qwen3-asr+context",
+ "clip": "d22",
+ "secs": 10.525,
+ "ms": 10034,
+ "usd": 0.00007965,
+ "text": "Bun is about twice as fast as PNPm on our mono repo, but Deno still breaks the Vite plugin. Ask Kenji to write that up."
+}

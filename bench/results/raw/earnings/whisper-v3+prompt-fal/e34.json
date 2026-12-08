@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3+prompt-fal",
+ "clip": "e34",
+ "secs": 15,
+ "ms": 3396,
+ "usd": null,
+ "text": "We have a new question and it comes in line of Bart Gysens from Morgan Stanley. Please go ahead. Hi Ismael, it's Bart from Morgan Stanley. Thank you for the presentation. I just wanted to follow up on your comments."
+}

@@ -1,0 +1,8 @@
+{
+ "model": "voxtral-small",
+ "clip": "d14",
+ "secs": 10.325,
+ "ms": 12729,
+ "usd": 0.0010301,
+ "text": "We should move billing from Stripe Checkout to Ramp for vendors and ask Deel whether contractors in Guadalajara can be paid in pesos."
+}

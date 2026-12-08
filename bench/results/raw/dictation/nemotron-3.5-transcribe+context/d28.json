@@ -1,0 +1,8 @@
+{
+ "model": "nemotron-3.5-transcribe+context",
+ "clip": "d28",
+ "secs": 9.425,
+ "ms": 5827,
+ "usd": 0.0001583604,
+ "text": "Please add Imogen Featherstonhaugh to the Slack channel for Fennix and give Bao Nguyen viewer access to the Grafana dashboard."
+}

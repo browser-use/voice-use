@@ -1,0 +1,8 @@
+{
+ "model": "qwen3-asr+context",
+ "clip": "d16",
+ "secs": 10.375,
+ "ms": 17827,
+ "usd": 0.00007857,
+ "text": "Message for Benedict: Nimbleport wants the Terraform module open sourced, but Quavna thinks we should wait until the Pulumi port is done."
+}

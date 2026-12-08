@@ -1,0 +1,8 @@
+{
+ "model": "whisper-v3+prompt-fal",
+ "clip": "d29",
+ "secs": 8.775,
+ "ms": 5476,
+ "usd": null,
+ "text": "The Puppeteer Scraper got blocked by Cloudflare again. Ask Hyunwoo if the browser-based trial is still active, otherwise you steal."
+}

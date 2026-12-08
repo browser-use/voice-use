@@ -1,0 +1,8 @@
+{
+ "model": "nemotron-3.5-transcribe+context",
+ "clip": "d03",
+ "secs": 9.844,
+ "ms": 12980,
+ "usd": 0.0001656003312,
+ "text": "Quick note for the standup. Katarina fixed the playwright flake, Joaquin is still blocked on the Vercel preview, and Thandiwe needs access to Grafana."
+}

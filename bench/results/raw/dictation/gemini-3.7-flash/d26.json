@@ -1,0 +1,8 @@
+{
+ "model": "gemini-3.7-flash",
+ "clip": "d26",
+ "secs": 10.2,
+ "ms": 12884,
+ "usd": 0.000771,
+ "text": "Can you ask Thiago to rerun the eval with Kafka turned off? Annika thinks the latency spike is coming from the Debezium connector."
+}

@@ -1,0 +1,8 @@
+{
+ "model": "qwen-omni",
+ "clip": "d42",
+ "secs": 8.044,
+ "ms": 8083,
+ "usd": 0.00020195,
+ "text": "Can you ask Wiremu to check the Sentry alerts? Something in the Hono router is throwing since Rasmus upgraded Drizzle."
+}

@@ -1,0 +1,8 @@
+{
+ "model": "nemotron-omni",
+ "clip": "d09",
+ "secs": 8.683,
+ "ms": 841,
+ "usd": null,
+ "text": "Ngozi wants to switch our docs from Docusaurus to Mintlify. I think that's fine but let's keep the Algolia search working."
+}

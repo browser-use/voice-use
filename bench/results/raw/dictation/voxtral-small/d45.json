@@ -1,0 +1,8 @@
+{
+ "model": "voxtral-small",
+ "clip": "d45",
+ "secs": 9.844,
+ "ms": 7379,
+ "usd": 0.0009805,
+ "text": "Pinged Oluwaseun about the Hetzner outage in Helsinki. Replicate and Modal were fine, but the Turso edge replicas were down for 10 minutes."
+}

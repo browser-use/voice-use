@@ -1,0 +1,8 @@
+{
+ "model": "gemini-3.8-flash",
+ "clip": "d01",
+ "secs": 10.35,
+ "ms": 8830,
+ "usd": 0.00080625,
+ "text": "Hey Niamh, can you move the Tinybird pipe to ClickHouse Cloud before Thursday? Oluwaseun said the PostHog export is double counting sign-ups again."
+}

@@ -1,0 +1,8 @@
+{
+ "model": "nemotron-3.5-transcribe+context",
+ "clip": "d49",
+ "secs": 9.8,
+ "ms": 5703,
+ "usd": 0.00016495875,
+ "text": "Tell Bartholomew we'd love to test Vantablock with ClickHouse and Kafka, but the Debezium connector needs a license from Ignatius first."
+}
