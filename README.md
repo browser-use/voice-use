@@ -81,7 +81,7 @@ The menu bar icon has the rest: **Microphone**, **Play last recording** (hear wh
 
 ## Your dictionary
 
-One JSON file, `~/.config/voice-use/vocabulary.json`: `["Wojciech", "Supabase", "Hetzner"]`, or `{"entries": [{"term": "Tinybird", "weight": 9, "pinned": false}]}`. Each dictation sends the best-ranked terms as Scribe keyterms, plus the name and window title of the app you're dictating into (so they go to ElevenLabs too).
+One JSON file, `~/.config/voice-use/vocabulary.json`: `["Wojciech", "Supabase", "Hetzner"]`, or `{"entries": [{"term": "Tinybird", "weight": 9, "pinned": false}]}`. Each dictation sends the 201 best-ranked terms as Scribe keyterms (`"keyterms": N` in config.json changes it, 1-1000; over 100, Scribe bills each clip as at least 20 s), plus the name and window title of the app you're dictating into (so they go to ElevenLabs too).
 
 `node vocab/build.mjs` builds it for you from the names you already use: your Wispr Flow dictionary and history, and your Claude Code and Codex prompts from the last 90 days, all read locally.
 

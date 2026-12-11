@@ -2,7 +2,7 @@ import Foundation
 
 /// Where the key, the keyterm count and the dictionary come from, first hit wins:
 ///  key:        $ELEVENLABS_API_KEY, ~/.config/voice-use/config.json {apiKey}
-///  keyterms:   config.json {keyterms}, 100
+///  keyterms:   config.json {keyterms} (1-1000), 201
 ///  model:      config.json {model} ("scribe_v2" or "scribe_v3"), scribe_v2
 ///  dictionary: config.json {dictionary: path}, ~/.config/voice-use/vocabulary.json
 /// Nothing here is ever written by the app; the key is read on each dictation, so adding it needs no restart.
