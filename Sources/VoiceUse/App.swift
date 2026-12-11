@@ -36,6 +36,9 @@ final class Session {
     var loadConfig: @Sendable () -> Config = { Config.load() }
     var transcribe: @Sendable (Data, String, [String]) async throws -> Scribe.Heard = { try await Scribe.call($0, key: $1, terms: $2) }
     var paste: (String, Bool) -> Void = { Paste.insert($0, keep: $1) }
+    /// The Carbon re-check (clip, Scribe's draft, dictionary, OpenRouter key -> fixed text or nil) and the in-app swap.
+    var recheck: @Sendable (URL, String, [String], String) async -> String? = { await Carbon.recheck(audio: $0, draft: $1, dictionary: $2, key: $3) }
+    var replaceInApp: (String, String, NSRunningApplication?) -> Bool = { Carbon.replaceInApp(old: $0, new: $1, target: $2) }
     /// What the last dictation said, for the menu's "Copy last transcript" when a paste had nowhere to go.
     private(set) var lastText = ""
     private var lastTextAt = Date.distantPast
@@ -217,9 +220,21 @@ final class Session {
                     // History takes the audio file (moved, not copied) when it is kept; else it goes.
                     let history = self?.history
                     let keep = config.keepAudio
+                    // Carbon re-check (off by default): a copy of the clip, taken before history moves it.
+                    let recheck = config.carbonApplies(seconds: seconds) ? self?.recheck : nil
                     Task.detached(priority: .utility) {
-                        history?.add(text: heard.text, at: released, seconds: seconds, app: target?.localizedName, language: heard.language, audio: keep ? url : nil, mic: mic)
+                        var clip: URL?
+                        if recheck != nil {
+                            let copy = FileManager.default.temporaryDirectory.appendingPathComponent("carbon-\(UUID().uuidString).m4a")
+                            if (try? FileManager.default.copyItem(at: url, to: copy)) != nil { clip = copy }
+                        }
+                        let row = history?.add(text: heard.text, at: released, seconds: seconds, app: target?.localizedName, language: heard.language, audio: keep ? url : nil, mic: mic)
                         try? FileManager.default.removeItem(at: url)   // a no-op after a successful move
+                        guard let recheck, let clip, let key = config.openrouterKey else { return }
+                        defer { try? FileManager.default.removeItem(at: clip) }
+                        guard let fixed = await recheck(clip, heard.text, Array(config.dictionary.terms.prefix(Carbon.maxTerms)), key) else { return }
+                        if let row { history?.update(id: row.id, text: fixed) }
+                        await self?.applyFix(draft: heard.text, fixed: fixed, released: released, target: target, config: config)
                     }
                 }
                 stat.totalMs = Int(Date().timeIntervalSince(released) * 1000)
@@ -238,6 +253,15 @@ final class Session {
                 self?.onResult(.failure(error), stat)
             }
         }
+    }
+
+    /// Carbon's fix, after the paste: the last transcript, the clipboard (only while it still holds the draft), and
+    /// the app (only where Carbon.replaceInApp finds the draft safely).
+    func applyFix(draft: String, fixed: String, released: Date, target: NSRunningApplication?, config: Config) {
+        if released == lastTextAt { lastText = fixed }
+        let space = config.trailingSpace ? " " : ""
+        if config.copyToClipboard, NSPasteboard.general.string(forType: .string) == draft + space { Paste.copy(fixed + space) }
+        _ = replaceInApp(draft, fixed, target)
     }
 
     enum Failure: LocalizedError {

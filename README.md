@@ -85,6 +85,18 @@ One JSON file, `~/.config/voice-use/vocabulary.json`: `["Wojciech", "Supabase", 
 
 `node vocab/build.mjs` builds it for you from the names you already use: your Wispr Flow dictionary and history, and your Claude Code and Codex prompts from the last 90 days, all read locally.
 
+### Carbon re-check (optional, off by default)
+
+For long dictations you can have a second model fix the names Scribe missed. Scribe's text still pastes at once; then, for clips of 30 s or more, Gemini 4 Carbon (through OpenRouter) hears the same clip with your whole dictionary and Scribe's draft, and changes only misheard names. The fix replaces the draft in History, on the clipboard (if the draft is still there) and in the text field you dictated into (only when the draft is still in it, exactly once). If anything fails, or the answer looks like a rewrite rather than a name fix, Scribe's text stays.
+
+Turn it on in `~/.config/voice-use/config.json`:
+
+```json
+{"carbonRecheck": true, "openrouterKey": "sk-or-..."}
+```
+
+`OPENROUTER_API_KEY` works instead of `openrouterKey`; only OpenRouter keys (`sk-or-`) are accepted. `"carbonMinSeconds": 30` sets the cutoff. Each re-check logs a timing line (never text or audio) to `~/Library/Logs/Voice Use/carbon.jsonl`. With it on, those clips also go to OpenRouter and Google.
+
 ## Privacy
 
 Your audio goes from your Mac straight to ElevenLabs with your key. No server of ours sits in between, and there is no telemetry. ElevenLabs keeps API audio and may use it to improve their models unless you opt out under **Data use** in your ElevenLabs account; zero retention is only offered on their enterprise plan. Transcripts and recordings stay on your Mac in `~/Library/Application Support/Voice Use`.
