@@ -71,6 +71,15 @@ final class KeytermsTests: XCTestCase {
         XCTAssertNil(Config.validLanguage(""))
     }
 
+    func testDefaultSendsWholeDictionaryUpTo201() {
+        var config = Config()
+        XCTAssertEqual(config.keyterms, 201)
+        let terms = (1...250).map { "Term\($0)" }
+        config.dictionary = VoiceDictionary.Loaded(terms: terms, pinned: 0)
+        XCTAssertEqual(config.keyterms().count, 201)
+        XCTAssertEqual(config.keyterms(), Array(terms.prefix(201)))
+    }
+
     func testModelDefaultsToV2AndConfigMayPickV3() {
         XCTAssertEqual(Config().model, "scribe_v2")
         let v3 = String(decoding: Scribe.form(Data("A".utf8), terms: [], model: "scribe_v3", boundary: "B"), as: UTF8.self)

@@ -12,7 +12,9 @@ enum Scribe {
            ["127.0.0.1", "localhost", "::1"].contains(url.host ?? "") { return url }
         return api
     }
-    static let defaultKeyterms = 100
+    /// Keyterms per clip. 201 = a typical personal dictionary in full: on a 60-clip real-dictation bench, names wrong
+    /// went from 16.3% with the top 100 to 10.9% with all 201. Over 100, Scribe bills each clip as at least 20 s.
+    static let defaultKeyterms = 201
     /// The speech-to-text model: scribe_v2 unless config.json {"model"} names another in `models`.
     static let defaultModel = "scribe_v2"
     static let models: Set<String> = ["scribe_v2", "scribe_v3"]
