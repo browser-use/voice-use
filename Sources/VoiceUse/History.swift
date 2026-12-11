@@ -71,6 +71,17 @@ final class History: @unchecked Sendable {
         return stored
     }
 
+    /// A transcript's text, replaced (the Carbon re-check's fix). Empty text is ignored.
+    func update(id: Int64, text: String) {
+        let text = text.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !text.isEmpty else { return }
+        let ok = queue.sync { () -> Bool in
+            guard open() != nil else { return false }
+            return exec("UPDATE transcripts SET text = ? WHERE id = ?") { s in Self.bind(s, 1, text); sqlite3_bind_int64(s, 2, id) }
+        }
+        if ok { notify() }
+    }
+
     func delete(id: Int64) {
         queue.sync {
             guard open() != nil else { return }

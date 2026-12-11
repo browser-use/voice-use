@@ -123,8 +123,8 @@ final class HotkeyTests: XCTestCase {
                                           [.maskAlternate, .maskControl], [.maskAlternate, .maskShift],
                                           [.maskAlternate, .maskSecondaryFn]]
         for flags in combinations {
-            XCTAssertNotNil(h.handle(.keyDown, key(v, down: true, flags: flags)), "flags: \(flags.rawValue)")
-            XCTAssertNotNil(h.handle(.keyUp, key(v, down: false, flags: flags)), "flags: \(flags.rawValue)")
+            XCTAssertTrue(h.handle(.keyDown, key(v, down: true, flags: flags)) != nil, "flags: \(flags.rawValue)")
+            XCTAssertTrue(h.handle(.keyUp, key(v, down: false, flags: flags)) != nil, "flags: \(flags.rawValue)")
         }
     }
 

@@ -5,6 +5,8 @@ import Foundation
 ///  keyterms:   config.json {keyterms}, 100
 ///  model:      config.json {model} ("scribe_v2" or "scribe_v3"), scribe_v2
 ///  dictionary: config.json {dictionary: path}, ~/.config/voice-use/vocabulary.json
+///  carbon:     config.json {carbonRecheck: true} (off by default), {carbonMinSeconds}, 30;
+///              OpenRouter key: $OPENROUTER_API_KEY, config.json {openrouterKey} (only "sk-or-" keys)
 /// Nothing here is ever written by the app; the key is read on each dictation, so adding it needs no restart.
 /// Each field is taken on its own (a bad "keyterms" does not lose the key); what is wrong is said in `problem`.
 struct Config {
@@ -18,6 +20,11 @@ struct Config {
     var holdSeconds: Double = 0.3
     /// Leave every transcript on the clipboard (Wispr Flow does). Off: the previous clipboard comes back after 1 s.
     var copyToClipboard = true
+    /// Carbon re-check (Carbon.swift): off unless config.json {"carbonRecheck": true}. Clips of at least
+    /// `carbonMinSeconds` get a second listen after the paste; needs an OpenRouter key.
+    var carbonRecheck = false
+    var carbonMinSeconds: Double = Carbon.defaultMinSeconds
+    var openrouterKey: String?
     /// Keep the m4a next to the transcript in history, for playback. Off: deleted right after Scribe answers.
     var keepAudio: Bool { UserDefaults.standard.object(forKey: "keepAudio") as? Bool ?? true }
     /// Hold Fn to talk (Wispr Flow's push to talk). Off: Fn alone does nothing, only Fn+Space dictates.
@@ -65,9 +72,9 @@ struct Config {
         return (object, true, false)
     }
 
-    static func load(environment: [String: String] = ProcessInfo.processInfo.environment) -> Config {
+    static func load(environment: [String: String] = ProcessInfo.processInfo.environment, file: URL = ownFile) -> Config {
         var config = Config()
-        let own = json(ownFile)
+        let own = json(file)
         if own.broken { config.problem = "~/.config/voice-use/config.json is not valid JSON" }
         if let key = validKey(environment["ELEVENLABS_API_KEY"]) { config.apiKey = key; config.keySource = "ELEVENLABS_API_KEY" }
         else if let key = validKey(own.object?["apiKey"] as? String) { config.apiKey = key; config.keySource = "~/.config/voice-use/config.json" }
@@ -91,9 +98,17 @@ struct Config {
         if let v = own.object?["trailingSpace"] as? Bool { config.trailingSpace = v }
         if let v = own.object?["holdSeconds"] as? Double, (0.1...2).contains(v) { config.holdSeconds = v }
         if let v = own.object?["copyToClipboard"] as? Bool { config.copyToClipboard = v }
+        if let v = own.object?["carbonRecheck"] as? Bool { config.carbonRecheck = v }
+        if let v = own.object?["carbonMinSeconds"] as? Double, (1...600).contains(v) { config.carbonMinSeconds = v }
+        config.openrouterKey = Carbon.validKey(environment["OPENROUTER_API_KEY"]) ?? Carbon.validKey(own.object?["openrouterKey"] as? String)
         // v0.1.1 had "keepAudio" in config.json; it seeds the menu toggle once.
         if let v = own.object?["keepAudio"] as? Bool, UserDefaults.standard.object(forKey: "keepAudio") == nil { UserDefaults.standard.set(v, forKey: "keepAudio") }
         return config
+    }
+
+    /// Whether this clip gets the Carbon re-check: switched on, an OpenRouter key, long enough.
+    func carbonApplies(seconds: Double) -> Bool {
+        carbonRecheck && openrouterKey != nil && seconds >= carbonMinSeconds
     }
 
     /// This recording's keyterms: the dictionary plus what's on screen (front app name, window title).
